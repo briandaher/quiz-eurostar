@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* --- 1. VARIABLES & COULEURS EUROSTAR --- */
+:root {
+  --eurostar-blue: #002663;  /* Bleu Nuit Officiel */
+  --eurostar-dark: #001b47;  /* Variante plus sombre pour les dégradés */
+  --eurostar-gold: #FFD500;  /* Jaune/Or Officiel */
+}
+
+body {
+  margin: 0;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  /* Fond global avec un léger dégradé pour la profondeur */
+  background: radial-gradient(circle at top left, #003380, var(--eurostar-blue));
+  background-attachment: fixed; /* Le fond reste fixe quand on scrolle */
+  color: #333;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* --- 2. CLASSES UTILITAIRES PERSONNALISÉES --- */
+/* Ces classes permettent d'utiliser les couleurs Eurostar comme des classes Tailwind */
+
+.text-eurostar-blue { color: var(--eurostar-blue); }
+.text-eurostar-gold { color: var(--eurostar-gold); }
+
+.bg-eurostar-blue { background-color: var(--eurostar-blue); }
+.bg-eurostar-gold { background-color: var(--eurostar-gold); }
+
+.border-eurostar-blue { border-color: var(--eurostar-blue); }
+.border-eurostar-gold { border-color: var(--eurostar-gold); }
+
+/* Dégradés personnalisés pour Tailwind */
+.from-eurostar-blue { --tw-gradient-from: var(--eurostar-blue); --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to); }
+.to-eurostar-dark { --tw-gradient-to: var(--eurostar-dark); }
+.via-eurostar-gold { --tw-gradient-via: var(--eurostar-gold); --tw-gradient-stops: var(--tw-gradient-from), var(--eurostar-gold), var(--tw-gradient-to); }
+
+
+/* --- 3. EFFETS DE VERRE (GLASSMORPHISM) --- */
+
+/* Effet verre transparent (pour l'écran d'accueil et les boutons) */
+.glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+/* Effet carte opaque (pour les questions, pour la lisibilité) */
+.glass-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.5); /* Ombre forte pour détacher du fond */
+}
+
+
+/* --- 4. ANIMATIONS --- */
+
+/* Flottement lent (pour le panneau d'accueil) */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Pulsation lente (pour le cercle de fond décoratif) */
+@keyframes pulse-slow {
+  0%, 100% { opacity: 0.1; transform: scale(1); }
+  50% { opacity: 0.25; transform: scale(1.1); }
+}
+.animate-pulse-slow {
+  animation: pulse-slow 5s infinite;
+}
+
+/* Apparition fluide vers le haut (pour les cartes de questions) */
+@keyframes slide-up {
+  from { 
+    opacity: 0; 
+    transform: translateY(30px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+.animate-slide-up {
+  animation: slide-up 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}

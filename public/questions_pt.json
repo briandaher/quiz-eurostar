@@ -1,0 +1,5602 @@
+[
+  {
+    "id": 1,
+    "category": "História",
+    "difficulty": "discovery",
+    "question": "Em que ano realizou a Eurostar a sua primeira viagem comercial?",
+    "options": [
+      "1992",
+      "1994",
+      "1996",
+      "2000"
+    ],
+    "correctIndex": 1,
+    "feedback": "O serviço comercial começou a 14 de novembro de 1994."
+  },
+  {
+    "id": 2,
+    "category": "Engenharia",
+    "difficulty": "discovery",
+    "question": "Qual é o comprimento total do Túnel da Mancha?",
+    "options": [
+      "38 km",
+      "40,7 km",
+      "50,5 km",
+      "58,9 km"
+    ],
+    "correctIndex": 2,
+    "feedback": "O túnel tem 50,5 km de comprimento, com 38 km debaixo do mar."
+  },
+  {
+    "id": 3,
+    "category": "Engenharia",
+    "difficulty": "discovery",
+    "question": "Verdadeiro ou Falso: O Túnel da Mancha é composto por três túneis distintos.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas dois",
+      "Depende"
+    ],
+    "correctIndex": 0,
+    "feedback": "Verdadeiro: Existem dois túneis ferroviários e um túnel de serviço central."
+  },
+  {
+    "id": 4,
+    "category": "História",
+    "difficulty": "discovery",
+    "question": "Quem inaugurou o Túnel da Mancha em 1994?",
+    "options": [
+      "Tony Blair e Jacques Chirac",
+      "François Mitterrand e a Rainha Isabel II",
+      "Margaret Thatcher e François Mitterrand",
+      "John Major e François Mitterrand"
+    ],
+    "correctIndex": 1,
+    "feedback": "A inauguração teve lugar a 6 de maio de 1994 com François Mitterrand e a Rainha Isabel II."
+  },
+  {
+    "id": 5,
+    "category": "Capacidade",
+    "difficulty": "discovery",
+    "question": "Quantos passageiros pode transportar um comboio Eurostar e320?",
+    "options": [
+      "571 passageiros",
+      "779 passageiros",
+      "894 passageiros",
+      "994 passageiros"
+    ],
+    "correctIndex": 2,
+    "feedback": "Um comboio Eurostar e320 pode acolher até 894 passageiros."
+  },
+  {
+    "id": 6,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "Em que país se situa a estação St Pancras International?",
+    "options": [
+      "Bélgica",
+      "Países Baixos",
+      "Reino Unido",
+      "França"
+    ],
+    "correctIndex": 2,
+    "feedback": "St Pancras International é o terminal da Eurostar em Londres."
+  },
+  {
+    "id": 7,
+    "category": "Engenharia",
+    "difficulty": "discovery",
+    "question": "Qual é a velocidade comercial máxima de um comboio Eurostar?",
+    "options": [
+      "250 km/h",
+      "300 km/h",
+      "320 km/h",
+      "350 km/h"
+    ],
+    "correctIndex": 1,
+    "feedback": "A velocidade comercial máxima é de 300 km/h em linhas de alta velocidade."
+  },
+  {
+    "id": 8,
+    "category": "Rede",
+    "difficulty": "discovery",
+    "question": "A Eurostar liga apenas Paris e Londres.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas no verão",
+      "Com Bruxelas também"
+    ],
+    "correctIndex": 1,
+    "feedback": "Falso! A Eurostar serve também Bruxelas, Amesterdão, Roterdão, Colónia e muito mais."
+  },
+  {
+    "id": 9,
+    "category": "Rede",
+    "difficulty": "discovery",
+    "question": "Qual é a duração média da viagem Paris-Londres?",
+    "options": [
+      "1h33",
+      "2h17",
+      "2h38",
+      "3h01"
+    ],
+    "correctIndex": 1,
+    "feedback": "A viagem direta demora cerca de 2h17."
+  },
+  {
+    "id": 10,
+    "category": "História",
+    "difficulty": "discovery",
+    "question": "Em que ano a Eurostar mudou de Waterloo para St Pancras?",
+    "options": [
+      "1994",
+      "2000",
+      "2007",
+      "2012"
+    ],
+    "correctIndex": 2,
+    "feedback": "A mudança ocorreu a 14 de novembro de 2007."
+  },
+  {
+    "id": 11,
+    "category": "História",
+    "difficulty": "expert",
+    "question": "Que arquiteto desenhou o hotel gótico de St Pancras?",
+    "options": [
+      "George Gilbert Scott",
+      "Gustave Eiffel",
+      "Antoni Gaudí",
+      "Frank Lloyd Wright"
+    ],
+    "correctIndex": 0,
+    "feedback": "Sir George Gilbert Scott desenhou o magnífico hotel neogótico."
+  },
+  {
+    "id": 12,
+    "category": "História",
+    "difficulty": "discovery",
+    "question": "Quanto tempo durou a construção do túnel?",
+    "options": [
+      "3 anos",
+      "6 anos",
+      "10 anos",
+      "15 anos"
+    ],
+    "correctIndex": 1,
+    "feedback": "A construção durou cerca de 6 anos (1987-1993)."
+  },
+  {
+    "id": 13,
+    "category": "Cultura",
+    "difficulty": "expert",
+    "question": "Que empresa gere a infraestrutura do Túnel da Mancha?",
+    "options": [
+      "SNCF",
+      "Getlink",
+      "Channel Rail",
+      "Eurostar"
+    ],
+    "correctIndex": 1,
+    "feedback": "A Getlink (anteriormente Eurotunnel) gere a infraestrutura."
+  },
+  {
+    "id": 14,
+    "category": "História",
+    "difficulty": "discovery",
+    "question": "Quantos passageiros a Eurostar tinha transportado até ao final de 2013?",
+    "options": [
+      "10 milhões",
+      "50 milhões",
+      "100 milhões",
+      "140 milhões"
+    ],
+    "correctIndex": 3,
+    "feedback": "No final de 2013, a Eurostar tinha transportado mais de 140 milhões de passageiros."
+  },
+  {
+    "id": 15,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Qual era o logótipo original da Eurostar?",
+    "options": [
+      "Uma estrela vermelha",
+      "Três linhas formando um E",
+      "Um comboio azul",
+      "Um círculo amarelo"
+    ],
+    "correctIndex": 1,
+    "feedback": "O logótipo original apresentava três linhas formando um 'E' com uma estrela."
+  },
+  {
+    "id": 16,
+    "category": "Rede",
+    "difficulty": "discovery",
+    "question": "De que estação de Londres partia a Eurostar antes de 2007?",
+    "options": [
+      "Waterloo International",
+      "King's Cross",
+      "Victoria",
+      "Paddington"
+    ],
+    "correctIndex": 0,
+    "feedback": "Os comboios partiam da estação de Waterloo International."
+  },
+  {
+    "id": 17,
+    "category": "Engenharia",
+    "difficulty": "expert",
+    "question": "Que tecnologia utilizavam os primeiros comboios Eurostar (TMST)?",
+    "options": [
+      "TGV francês",
+      "ICE alemão",
+      "Shinkansen japonês",
+      "AVE espanhol"
+    ],
+    "correctIndex": 0,
+    "feedback": "Os primeiros comboios (Classe 373) baseavam-se na tecnologia do TGV francês."
+  },
+  {
+    "id": 18,
+    "category": "Engenharia",
+    "difficulty": "discovery",
+    "question": "Quanto tempo demora a atravessar o túnel no Eurostar?",
+    "options": [
+      "20 minutos",
+      "35 minutos",
+      "50 minutos",
+      "1 hora"
+    ],
+    "correctIndex": 1,
+    "feedback": "Atravessar o túnel demora aproximadamente 35 minutos."
+  },
+  {
+    "id": 19,
+    "category": "Rede",
+    "difficulty": "discovery",
+    "question": "Qual é a principal estação servida em Bruxelas?",
+    "options": [
+      "Bruxelas-Norte",
+      "Bruxelas-Central",
+      "Bruxelas-Midi (Zuid)",
+      "Bruxelas-Schuman"
+    ],
+    "correctIndex": 2,
+    "feedback": "Os comboios Eurostar chegam a Bruxelas-Midi (Zuid)."
+  },
+  {
+    "id": 20,
+    "category": "Cultura",
+    "difficulty": "expert",
+    "question": "Quem foi o primeiro passageiro 'oficial' (excluindo Chefes de Estado)?",
+    "options": [
+      "Um jornalista",
+      "Um vencedor de concurso",
+      "Um funcionário",
+      "Desconhecido"
+    ],
+    "correctIndex": 3,
+    "feedback": "É difícil nomear um único 'primeiro' passageiro fora dos oficiais."
+  },
+  {
+    "id": 21,
+    "category": "Viagem",
+    "difficulty": "discovery",
+    "question": "É necessário passaporte para viajar com a Eurostar?",
+    "options": [
+      "Sim, obrigatório",
+      "Não, o CC é suficiente",
+      "Apenas para Londres",
+      "Depende da idade"
+    ],
+    "correctIndex": 0,
+    "feedback": "Desde o Brexit, é obrigatório um passaporte válido para entrar no Reino Unido."
+  },
+  {
+    "id": 22,
+    "category": "Rede",
+    "difficulty": "discovery",
+    "question": "A Eurostar serve o Sul de França?",
+    "options": [
+      "Sim, no verão (Avinhão/Marselha)",
+      "Não, nunca",
+      "Apenas Lyon",
+      "Apenas Bordéus"
+    ],
+    "correctIndex": 0,
+    "feedback": "Serviços sazonais (Eurostar Sun) servem o Sul de França."
+  },
+  {
+    "id": 23,
+    "category": "Estações",
+    "difficulty": "expert",
+    "question": "Que estátua famosa de 9m se encontra em St Pancras?",
+    "options": [
+      "The Meeting Place",
+      "The Traveller",
+      "The Train",
+      "The Clock"
+    ],
+    "correctIndex": 0,
+    "feedback": "A estátua 'The Meeting Place' retrata um casal abraçado."
+  },
+  {
+    "id": 24,
+    "category": "Viagem",
+    "difficulty": "discovery",
+    "question": "Quanta bagagem pode levar na classe Standard?",
+    "options": [
+      "1 mala + 1 saco",
+      "2 malas + 1 bagagem de mão",
+      "3 malas",
+      "Ilimitado"
+    ],
+    "correctIndex": 1,
+    "feedback": "Na classe Standard, pode levar 2 malas e 1 peça de bagagem de mão."
+  },
+  {
+    "id": 25,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Existe serviço de restauração a bordo?",
+    "options": [
+      "Sim, o Eurostar Café",
+      "Não",
+      "Apenas água",
+      "Apenas em Premier"
+    ],
+    "correctIndex": 0,
+    "feedback": "O Eurostar Café oferece bebidas e snacks a todos os passageiros."
+  },
+  {
+    "id": 26,
+    "category": "Rede",
+    "difficulty": "discovery",
+    "question": "Que cidade holandesa é servida pela Eurostar?",
+    "options": [
+      "Utrecht",
+      "Roterdão",
+      "Eindhoven",
+      "Haia"
+    ],
+    "correctIndex": 1,
+    "feedback": "A Eurostar serve Roterdão e Amesterdão nos Países Baixos."
+  },
+  {
+    "id": 27,
+    "category": "Engenharia",
+    "difficulty": "discovery",
+    "question": "Qual é o comprimento da secção submarina do túnel?",
+    "options": [
+      "20 km",
+      "30 km",
+      "38 km",
+      "45 km"
+    ],
+    "correctIndex": 2,
+    "feedback": "A secção submarina mede 38 km, um recorde mundial."
+  },
+  {
+    "id": 28,
+    "category": "Rede",
+    "difficulty": "discovery",
+    "question": "Que domínio esquiável serve o Eurostar Snow?",
+    "options": [
+      "Os Três Vales",
+      "Paradiski",
+      "Portes du Soleil",
+      "Espace Killy"
+    ],
+    "correctIndex": 1,
+    "feedback": "Serve a zona de Paradiski via Bourg-Saint-Maurice."
+  },
+  {
+    "id": 29,
+    "category": "Rede",
+    "difficulty": "discovery",
+    "question": "Quantos países atravessa a linha Eurostar?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 2,
+    "feedback": "As linhas atravessam o Reino Unido, França, Bélgica e Países Baixos (4 países)."
+  },
+  {
+    "id": 30,
+    "category": "Engenharia",
+    "difficulty": "intermediate",
+    "question": "O Túnel da Mancha é o túnel ferroviário mais longo do mundo.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "É o Seikan",
+      "É o Gotardo"
+    ],
+    "correctIndex": 1,
+    "feedback": "Falso, é o túnel de base de São Gotardo (Suíça). Mas o Túnel da Mancha tem a secção submarina mais longa."
+  },
+  {
+    "id": 31,
+    "category": "Engenharia",
+    "difficulty": "intermediate",
+    "question": "Qual é a profundidade média do túnel abaixo do leito marinho?",
+    "options": [
+      "20m",
+      "45m",
+      "75m",
+      "100m"
+    ],
+    "correctIndex": 1,
+    "feedback": "Situa-se em média a 45m abaixo do leito marinho."
+  },
+  {
+    "id": 32,
+    "category": "Rede",
+    "difficulty": "discovery",
+    "question": "Que estação permite ligações para o norte de França?",
+    "options": [
+      "Lille Europe",
+      "Calais-Fréthun",
+      "Amiens",
+      "Rouen"
+    ],
+    "correctIndex": 0,
+    "feedback": "Lille Europe é um centro importante para ligações TGV."
+  },
+  {
+    "id": 33,
+    "category": "Engenharia",
+    "difficulty": "expert",
+    "question": "Que sistema de segurança impede a colisão de comboios?",
+    "options": [
+      "TVM 430",
+      "ETCS",
+      "KVB",
+      "AWS"
+    ],
+    "correctIndex": 0,
+    "feedback": "O TVM 430 (Transmission Voie-Machine) gere a sinalização na cabine."
+  },
+  {
+    "id": 34,
+    "category": "Rede",
+    "difficulty": "discovery",
+    "question": "Qual é a duração da viagem Londres-Bruxelas?",
+    "options": [
+      "1h30",
+      "1h53",
+      "2h15",
+      "2h45"
+    ],
+    "correctIndex": 1,
+    "feedback": "A viagem mais rápida para Bruxelas demora cerca de 1h53."
+  },
+  {
+    "id": 35,
+    "category": "Rede",
+    "difficulty": "discovery",
+    "question": "Qual é a duração da viagem Londres-Lille?",
+    "options": [
+      "1h22",
+      "1h40",
+      "2h00",
+      "2h20"
+    ],
+    "correctIndex": 0,
+    "feedback": "Londres a Lille demora apenas 1h22!"
+  },
+  {
+    "id": 36,
+    "category": "Capacidade",
+    "difficulty": "intermediate",
+    "question": "Qual é a capacidade de um comboio Eurostar e300 clássico?",
+    "options": [
+      "500 lugares",
+      "750 lugares",
+      "894 lugares",
+      "1000 lugares"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os comboios originais (e300) transportam cerca de 750 passageiros."
+  },
+  {
+    "id": 37,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Quantas rodas tem uma composição Eurostar e320?",
+    "options": [
+      "32",
+      "48",
+      "64",
+      "80"
+    ],
+    "correctIndex": 2,
+    "feedback": "Um comboio e320 tem 64 rodas (16 carruagens x 4 rodas)."
+  },
+  {
+    "id": 38,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Existe Wi-Fi a bordo?",
+    "options": [
+      "Sim, gratuito",
+      "Sim, pago",
+      "Não",
+      "Apenas em Business"
+    ],
+    "correctIndex": 0,
+    "feedback": "O Wi-Fi gratuito está disponível para todos os passageiros."
+  },
+  {
+    "id": 39,
+    "category": "Viagem",
+    "difficulty": "discovery",
+    "question": "Que classe oferece uma refeição servida no lugar?",
+    "options": [
+      "Eurostar Standard",
+      "Eurostar Premier",
+      "Eurostar Premier",
+      "Nenhuma"
+    ],
+    "correctIndex": 2,
+    "feedback": "A classe Eurostar Premier oferece refeições quentes servidas no lugar."
+  },
+  {
+    "id": 40,
+    "category": "Viagem",
+    "difficulty": "discovery",
+    "question": "Qual é o limite de líquidos permitido na bagagem?",
+    "options": [
+      "100ml",
+      "1 litro",
+      "500 ml",
+      "Sem limite"
+    ],
+    "correctIndex": 3,
+    "feedback": "Ao contrário dos aviões, não há limite de 100ml para líquidos!"
+  },
+  {
+    "id": 41,
+    "category": "Viagem",
+    "difficulty": "discovery",
+    "question": "As crianças com menos de 4 anos viajam grátis?",
+    "options": [
+      "Sim, ao colo",
+      "Não, tarifa reduzida",
+      "Sim, com assento",
+      "Não, tarifa completa"
+    ],
+    "correctIndex": 0,
+    "feedback": "Viajam grátis se forem ao colo de um adulto."
+  },
+  {
+    "id": 42,
+    "category": "Viagem",
+    "difficulty": "discovery",
+    "question": "Qual é o comprimento máximo de bagagem permitido?",
+    "options": [
+      "60cm",
+      "85cm",
+      "100cm",
+      "120cm"
+    ],
+    "correctIndex": 1,
+    "feedback": "O comprimento máximo é geralmente de 85cm para malas grandes."
+  },
+  {
+    "id": 43,
+    "category": "Viagem",
+    "difficulty": "intermediate",
+    "question": "Com quanta antecedência deve chegar antes da partida?",
+    "options": [
+      "15 min",
+      "30 min",
+      "45-60 min",
+      "2 horas"
+    ],
+    "correctIndex": 2,
+    "feedback": "Recomenda-se chegar 45 a 60 minutos antes da partida para os controlos."
+  },
+  {
+    "id": 44,
+    "category": "Viagem",
+    "difficulty": "discovery",
+    "question": "Os controlos de segurança são semelhantes aos dos aeroportos?",
+    "options": [
+      "Sim, idênticos",
+      "Não, mais rápidos",
+      "Não existem",
+      "Apenas passaporte"
+    ],
+    "correctIndex": 1,
+    "feedback": "São semelhantes (raios-X) mas mais fluidos e sem restrições de líquidos."
+  },
+  {
+    "id": 45,
+    "category": "Viagem",
+    "difficulty": "discovery",
+    "question": "Pode levar a sua própria comida a bordo?",
+    "options": [
+      "Sim",
+      "Não",
+      "Apenas snacks",
+      "Apenas água"
+    ],
+    "correctIndex": 0,
+    "feedback": "Sim, pode levar as suas próprias refeições e bebidas."
+  },
+  {
+    "id": 46,
+    "category": "Viagem",
+    "difficulty": "discovery",
+    "question": "São permitidos produtos frescos (carne, queijo) para o Reino Unido?",
+    "options": [
+      "Sim, ilimitado",
+      "Não, proibido (Brexit)",
+      "Apenas a vácuo",
+      "Apenas queijo"
+    ],
+    "correctIndex": 1,
+    "feedback": "Desde o Brexit, a importação de produtos frescos (carne, laticínios) para o Reino Unido é restrita."
+  },
+  {
+    "id": 47,
+    "category": "Viagem",
+    "difficulty": "discovery",
+    "question": "O que deve apresentar no check-in?",
+    "options": [
+      "O seu bilhete",
+      "O seu documento de identificação",
+      "O código QR",
+      "Tudo isso"
+    ],
+    "correctIndex": 3,
+    "feedback": "Deve apresentar o seu bilhete (código QR) e o seu passaporte."
+  },
+  {
+    "id": 48,
+    "category": "Viagem",
+    "difficulty": "discovery",
+    "question": "Há taxas para bagagem extra?",
+    "options": [
+      "Sim, sempre",
+      "Não, nunca",
+      "Apenas se muito grande",
+      "Nada previsto"
+    ],
+    "correctIndex": 0,
+    "feedback": "Sim, é cobrado um suplemento por bagagem volumosa ou em excesso."
+  },
+  {
+    "id": 49,
+    "category": "Viagem",
+    "difficulty": "discovery",
+    "question": "Qual é a regra para carrinhos de bebé?",
+    "options": [
+      "Devem ser dobrados",
+      "Proibidos",
+      "Pagos",
+      "No porão"
+    ],
+    "correctIndex": 0,
+    "feedback": "Viajam gratuitamente mas devem ser dobrados nos porta-bagagens."
+  },
+  {
+    "id": 50,
+    "category": "Viagem",
+    "difficulty": "intermediate",
+    "question": "Pessoas com pacemaker podem passar pelas portas de segurança?",
+    "options": [
+      "Sim, sem problema",
+      "Não, pedir revista manual",
+      "Proibido viajar",
+      "Necessita certificado"
+    ],
+    "correctIndex": 1,
+    "feedback": "Devem avisar o pessoal para evitar os detetores magnéticos."
+  },
+  {
+    "id": 51,
+    "category": "Viagem",
+    "difficulty": "discovery",
+    "question": "O que deve fazer se a porta emitir um novo bilhete?",
+    "options": [
+      "Ignorar",
+      "Guardá-lo para encontrar o seu novo lugar",
+      "Devolvê-lo",
+      "Chamar um agente"
+    ],
+    "correctIndex": 1,
+    "feedback": "Este bilhete indica uma mudança de lugar, deve guardá-lo."
+  },
+  {
+    "id": 52,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Os carrinhos de bebé são permitidos a bordo?",
+    "options": [
+      "Não",
+      "Sim, apenas dobrados",
+      "Sim, dobrados ou não",
+      "Apenas em Premier"
+    ],
+    "correctIndex": 2,
+    "feedback": "Os carrinhos são permitidos, dobrados ou não, e não contam como bagagem."
+  },
+  {
+    "id": 53,
+    "category": "Viagem",
+    "difficulty": "discovery",
+    "question": "Fogos de artifício são permitidos na bagagem Eurostar.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas pequenos",
+      "Com autorização"
+    ],
+    "correctIndex": 1,
+    "feedback": "Todos os explosivos e artigos pirotécnicos são estritamente proibidos."
+  },
+  {
+    "id": 54,
+    "category": "Capacidade",
+    "difficulty": "discovery",
+    "question": "Quanta bagagem pode levar um passageiro Eurostar Premier?",
+    "options": [
+      "2 malas + 1 bagagem de mão",
+      "3 malas + 1 bagagem de mão",
+      "4 malas + 1 bagagem de mão",
+      "Ilimitado"
+    ],
+    "correctIndex": 1,
+    "feedback": "A classe Eurostar Premier permite 3 malas de 85cm + 1 bagagem de mão."
+  },
+  {
+    "id": 55,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "São permitidas facas de cozinha a bordo?",
+    "options": [
+      "Sim, todas",
+      "Não, nenhumas",
+      "Apenas de lâmina curta",
+      "Com autorização"
+    ],
+    "correctIndex": 1,
+    "feedback": "As facas de cozinha são proibidas por razões de segurança."
+  },
+  {
+    "id": 56,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Deve retirar os seus dispositivos eletrónicos no controlo de segurança.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas computadores portáteis",
+      "Não é necessário"
+    ],
+    "correctIndex": 0,
+    "feedback": "Computadores, tablets e dispositivos eletrónicos devem ser colocados num tabuleiro."
+  },
+  {
+    "id": 57,
+    "category": "Viagem",
+    "difficulty": "discovery",
+    "question": "As bicicletas são permitidas no Eurostar?",
+    "options": [
+      "Sim, sempre",
+      "Não, nunca",
+      "Sim, desmontadas e embaladas",
+      "Apenas dobráveis"
+    ],
+    "correctIndex": 2,
+    "feedback": "As bicicletas devem ser desmontadas e embaladas numa capa de máx. 85cm."
+  },
+  {
+    "id": 58,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "O que fazer se tiver um pacemaker no controlo de segurança?",
+    "options": [
+      "Passar normalmente",
+      "Avisar o pessoal",
+      "Não passar",
+      "Mostrar certificado obrigatório"
+    ],
+    "correctIndex": 1,
+    "feedback": "Deve avisar o pessoal antes de passar pelo pórtico."
+  },
+  {
+    "id": 59,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Quantas classes de viagem oferece a Eurostar?",
+    "options": [
+      "2 classes",
+      "3 classes",
+      "4 classes",
+      "5 classes"
+    ],
+    "correctIndex": 1,
+    "feedback": "A Eurostar oferece Standard, Plus e Premier."
+  },
+  {
+    "id": 60,
+    "category": "Capacidade",
+    "difficulty": "discovery",
+    "question": "Que classe oferece uma refeição servida no lugar?",
+    "options": [
+      "Standard",
+      "Plus e Premier",
+      "Apenas Premier",
+      "Todas as classes"
+    ],
+    "correctIndex": 1,
+    "feedback": "As classes Plus e Premier incluem serviço de refeição no lugar."
+  },
+  {
+    "id": 61,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "O wi-fi é gratuito a bordo de todos os comboios Eurostar.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas em Premier",
+      "Pago em todo o lado"
+    ],
+    "correctIndex": 0,
+    "feedback": "O wi-fi gratuito está disponível em todas as classes."
+  },
+  {
+    "id": 62,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "O que é o Club Eurostar?",
+    "options": [
+      "Uma sala de espera",
+      "Um programa de fidelidade",
+      "Uma classe de viagem",
+      "Um restaurante"
+    ],
+    "correctIndex": 1,
+    "feedback": "É o programa de fidelidade da Eurostar que recompensa os viajantes."
+  },
+  {
+    "id": 63,
+    "category": "Comida e Bebida",
+    "difficulty": "discovery",
+    "question": "Onde se encontra o Eurostar Café?",
+    "options": [
+      "Na estação",
+      "A bordo do comboio",
+      "No túnel",
+      "No aeroporto"
+    ],
+    "correctIndex": 1,
+    "feedback": "O Eurostar Café é uma carruagem-bar a bordo do comboio."
+  },
+  {
+    "id": 64,
+    "category": "Capacidade",
+    "difficulty": "discovery",
+    "question": "Os passageiros Premier têm acesso a lounges exclusivos.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas em Londres",
+      "Apenas em Paris"
+    ],
+    "correctIndex": 0,
+    "feedback": "Os lounges Premier estão disponíveis em Londres, Paris e Bruxelas."
+  },
+  {
+    "id": 65,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Como se ganham pontos no Club Eurostar?",
+    "options": [
+      "Viajando frequentemente",
+      "Por cada euro gasto",
+      "Ambos",
+      "Não se ganham pontos"
+    ],
+    "correctIndex": 2,
+    "feedback": "Ganha-se 1 ponto por euro gasto e pontos extra consoante a frequência."
+  },
+  {
+    "id": 66,
+    "category": "Comida e Bebida",
+    "difficulty": "discovery",
+    "question": "Que bebida é servida na classe Premier?",
+    "options": [
+      "Apenas café",
+      "Sumo de fruta",
+      "Champanhe",
+      "Apenas água"
+    ],
+    "correctIndex": 2,
+    "feedback": "O champanhe está incluído no serviço Premier."
+  },
+  {
+    "id": 67,
+    "category": "Capacidade",
+    "difficulty": "discovery",
+    "question": "Pode escolher o seu lugar gratuitamente na classe Standard.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Com suplemento",
+      "Apenas online"
+    ],
+    "correctIndex": 0,
+    "feedback": "A escolha do lugar é gratuita para todas as classes."
+  },
+  {
+    "id": 68,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Quantos níveis de adesão existem no Club Eurostar?",
+    "options": [
+      "2 níveis",
+      "3 níveis",
+      "4 níveis",
+      "5 níveis"
+    ],
+    "correctIndex": 2,
+    "feedback": "Existem 4 níveis: Classique, Avantage, Carte Blanche e Étoile."
+  },
+  {
+    "id": 69,
+    "category": "Engenharia",
+    "difficulty": "discovery",
+    "question": "Existem tomadas elétricas nos comboios Eurostar?",
+    "options": [
+      "Não",
+      "Apenas em Premier",
+      "Sim, em todo o lado",
+      "Apenas em algumas carruagens"
+    ],
+    "correctIndex": 2,
+    "feedback": "Todas as carruagens Eurostar estão equipadas com tomadas elétricas."
+  },
+  {
+    "id": 70,
+    "category": "Viagem",
+    "difficulty": "discovery",
+    "question": "Os bilhetes Eurostar Premier são totalmente flexíveis.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Com taxas",
+      "Não reembolsáveis"
+    ],
+    "correctIndex": 0,
+    "feedback": "Os bilhetes Premier são trocáveis e reembolsáveis até 48h após a partida."
+  },
+  {
+    "id": 71,
+    "category": "Capacidade",
+    "difficulty": "discovery",
+    "question": "Que configuração de assentos tem a classe Plus?",
+    "options": [
+      "2+2",
+      "2+1",
+      "3+2",
+      "1+1"
+    ],
+    "correctIndex": 1,
+    "feedback": "A classe Plus tem uma configuração 2+1 para mais espaço."
+  },
+  {
+    "id": 72,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "As revistas estão disponíveis a bordo?",
+    "options": [
+      "Não",
+      "Sim, em Plus e Premier",
+      "Sim, em todo o lado",
+      "Apenas a pedido"
+    ],
+    "correctIndex": 1,
+    "feedback": "As revistas são oferecidas nas classes Plus e Premier."
+  },
+  {
+    "id": 73,
+    "category": "Meio Ambiente",
+    "difficulty": "discovery",
+    "question": "A Eurostar oferece uma plataforma de entretenimento digital a bordo.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas em Premier",
+      "Paga"
+    ],
+    "correctIndex": 0,
+    "feedback": "Mais de 300 horas de filmes e séries estão disponíveis gratuitamente."
+  },
+  {
+    "id": 74,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "Qual é a arquitetura da estação de St Pancras?",
+    "options": [
+      "Moderna",
+      "Gótica vitoriana",
+      "Art déco",
+      "Clássica"
+    ],
+    "correctIndex": 1,
+    "feedback": "St Pancras é uma obra-prima da arquitetura gótica vitoriana."
+  },
+  {
+    "id": 75,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "Qual é o nome da estátua emblemática de St Pancras?",
+    "options": [
+      "Os Amantes",
+      "The Meeting Place",
+      "A Viagem",
+      "A Partida"
+    ],
+    "correctIndex": 1,
+    "feedback": "'The Meeting Place' representa um casal a abraçar-se."
+  },
+  {
+    "id": 76,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "Existem lojas e restauração nas estações Eurostar.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas em Londres",
+      "Apenas em Paris"
+    ],
+    "correctIndex": 0,
+    "feedback": "Todas as estações Eurostar oferecem comércio e restauração."
+  },
+  {
+    "id": 77,
+    "category": "Comida e Bebida",
+    "difficulty": "discovery",
+    "question": "Onde se encontra o bar de champanhe mais longo da Europa?",
+    "options": [
+      "Gare du Nord",
+      "St Pancras",
+      "Bruxelas-Midi",
+      "Amesterdão Centraal"
+    ],
+    "correctIndex": 1,
+    "feedback": "St Pancras alberga o bar de champanhe mais longo da Europa."
+  },
+  {
+    "id": 78,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "Quantas linhas de metro servem King's Cross St Pancras?",
+    "options": [
+      "3 linhas",
+      "4 linhas",
+      "6 linhas",
+      "8 linhas"
+    ],
+    "correctIndex": 2,
+    "feedback": "6 linhas de metro servem esta estação, a mais conectada de Londres."
+  },
+  {
+    "id": 79,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "A estação de St Pancras foi construída no século XIX.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "No século XX",
+      "No século XVIII"
+    ],
+    "correctIndex": 0,
+    "feedback": "St Pancras foi inaugurada em 1868."
+  },
+  {
+    "id": 80,
+    "category": "Viagem",
+    "difficulty": "discovery",
+    "question": "Que tipo de scan se usa para passar os pórticos?",
+    "options": [
+      "Impressão digital",
+      "Reconhecimento facial",
+      "Código QR do bilhete",
+      "Cartão magnético"
+    ],
+    "correctIndex": 2,
+    "feedback": "Faz-se o scan do código QR ou código de barras do bilhete."
+  },
+  {
+    "id": 81,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "Há wi-fi gratuito nas estações Eurostar?",
+    "options": [
+      "Não",
+      "Sim, em todo o lado",
+      "Apenas nos lounges",
+      "Pago"
+    ],
+    "correctIndex": 1,
+    "feedback": "O wi-fi gratuito está disponível nos espaços públicos das estações."
+  },
+  {
+    "id": 82,
+    "category": "Capacidade",
+    "difficulty": "discovery",
+    "question": "Os passageiros Eurostar Premier têm filas prioritárias.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas em Londres",
+      "Apenas em Paris"
+    ],
+    "correctIndex": 0,
+    "feedback": "Os passageiros Eurostar Premier têm acesso a filas prioritárias."
+  },
+  {
+    "id": 83,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "Que estação londrina utilizava a Eurostar antes de St Pancras?",
+    "options": [
+      "Victoria",
+      "Waterloo",
+      "King's Cross",
+      "Liverpool Street"
+    ],
+    "correctIndex": 1,
+    "feedback": "A Eurostar partia de Waterloo até à mudança para St Pancras em 2007."
+  },
+  {
+    "id": 84,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "Quanto mede a estátua The Meeting Place em St Pancras?",
+    "options": [
+      "5 metros",
+      "7 metros",
+      "9 metros",
+      "12 metros"
+    ],
+    "correctIndex": 2,
+    "feedback": "Esta estátua de bronze mede 9 metros de altura."
+  },
+  {
+    "id": 85,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "Existe um relógio histórico gigante em St Pancras.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Destruído",
+      "Nunca existiu"
+    ],
+    "correctIndex": 0,
+    "feedback": "O relógio gigante que domina o átrio é uma réplica fiel do original."
+  },
+  {
+    "id": 86,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Pode fazer compras enquanto espera pelo seu comboio Eurostar?",
+    "options": [
+      "Não",
+      "Sim, lojas variadas",
+      "Apenas duty-free",
+      "Apenas snacks"
+    ],
+    "correctIndex": 1,
+    "feedback": "As estações Eurostar oferecem muitas lojas, diferentes em cada estação."
+  },
+  {
+    "id": 87,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "Onde se situam os cais em St Pancras em relação ao nível da rua?",
+    "options": [
+      "Ao nível",
+      "6 metros acima",
+      "Na cave",
+      "10 metros acima"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os cais estão elevados 6 metros acima do nível da rua."
+  },
+  {
+    "id": 88,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "Há um serviço de perdidos e achados nas estações Eurostar.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas em Londres",
+      "Apenas online"
+    ],
+    "correctIndex": 0,
+    "feedback": "Um serviço de perdidos e achados está disponível em todas as estações."
+  },
+  {
+    "id": 89,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Qual é o papel principal de um maquinista Eurostar?",
+    "options": [
+      "Vender bilhetes",
+      "Conduzir o comboio em segurança",
+      "Servir as refeições",
+      "Controlar os passaportes"
+    ],
+    "correctIndex": 1,
+    "feedback": "O maquinista assegura a condução segura do comboio através de vários países."
+  },
+  {
+    "id": 90,
+    "category": "Rede",
+    "difficulty": "discovery",
+    "question": "Os maquinistas Eurostar conduzem em vários países.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas em França",
+      "Apenas no Reino Unido"
+    ],
+    "correctIndex": 0,
+    "feedback": "Os maquinistas são formados para conduzir em França, Bélgica e Reino Unido."
+  },
+  {
+    "id": 91,
+    "category": "Capacidade",
+    "difficulty": "discovery",
+    "question": "Quem recebe os passageiros à entrada do embarque?",
+    "options": [
+      "O maquinista",
+      "Os agentes de estação",
+      "Os revisores",
+      "Ninguém"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os agentes de estação recebem e orientam os passageiros."
+  },
+  {
+    "id": 92,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "Que profissão trata da informação aos viajantes na estação?",
+    "options": [
+      "Agente de estação",
+      "Maquinista",
+      "Agente de segurança",
+      "Revisor"
+    ],
+    "correctIndex": 0,
+    "feedback": "Os agentes de estação informam e assistem os viajantes."
+  },
+  {
+    "id": 93,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Existe um serviço de boas-vindas dedicado na classe Eurostar Premier.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas a bordo",
+      "Apenas na estação"
+    ],
+    "correctIndex": 0,
+    "feedback": "Um serviço de boas-vindas personalizado é oferecido na classe Eurostar Premier."
+  },
+  {
+    "id": 94,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Quantas pessoas trabalham aproximadamente para a Eurostar?",
+    "options": [
+      "500",
+      "1000",
+      "Mais de 2000",
+      "5000"
+    ],
+    "correctIndex": 2,
+    "feedback": "Mais de 2000 colaboradores trabalham para a Eurostar em 5 países."
+  },
+  {
+    "id": 95,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Quem assegura o serviço de restauração a bordo?",
+    "options": [
+      "O maquinista",
+      "Os agentes de bordo",
+      "Robôs",
+      "Serviço automático"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os agentes de bordo asseguram o serviço de restauração."
+  },
+  {
+    "id": 96,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Os agentes usam um uniforme oficial Eurostar.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas os maquinistas",
+      "Apenas em Premier"
+    ],
+    "correctIndex": 0,
+    "feedback": "Todos os agentes Eurostar usam um uniforme oficial."
+  },
+  {
+    "id": 97,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Que profissão verifica a segurança dos comboios antes da partida?",
+    "options": [
+      "Agente comercial",
+      "Maquinista e chefes de comboio",
+      "Agente de estação",
+      "Revisor"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os maquinistas e chefes de comboio verificam a segurança antes da partida."
+  },
+  {
+    "id": 98,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "Quem pode ajudar com assistência específica na estação?",
+    "options": [
+      "Os agentes de assistência (Nicollin)",
+      "O maquinista",
+      "A segurança",
+      "Os agentes de estação"
+    ],
+    "correctIndex": 0,
+    "feedback": "Os agentes de assistência (Nicollin) ajudam os passageiros com necessidades específicas."
+  },
+  {
+    "id": 99,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "É necessária uma formação especial para conduzir um Eurostar.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas para os principiantes",
+      "Não é necessário"
+    ],
+    "correctIndex": 0,
+    "feedback": "É necessária uma formação de 6 a 18 meses consoante a especialidade e anos de experiência."
+  },
+  {
+    "id": 100,
+    "category": "Viagem",
+    "difficulty": "discovery",
+    "question": "Quem gere os controlos de bilhetes nos pórticos?",
+    "options": [
+      "Os agentes de estação",
+      "Os revisores",
+      "O sistema automático",
+      "Os agentes de segurança"
+    ],
+    "correctIndex": 2,
+    "feedback": "O sistema de pórticos automáticos digitaliza os bilhetes."
+  },
+  {
+    "id": 101,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Que qualidade é essencial para um agente de estação?",
+    "options": [
+      "Falar 5 línguas",
+      "Sentido de serviço",
+      "Diploma universitário",
+      "Carta de condução"
+    ],
+    "correctIndex": 1,
+    "feedback": "O sentido de serviço e a facilidade de relacionamento são essenciais."
+  },
+  {
+    "id": 102,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Os agentes da Eurostar trabalham por vezes à noite e aos fins de semana.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Nunca aos fins de semana",
+      "Apenas de dia"
+    ],
+    "correctIndex": 0,
+    "feedback": "Os horários são adaptados à circulação dos comboios 7 dias por semana."
+  },
+  {
+    "id": 103,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Quem compõe as equipas internacionais da Eurostar?",
+    "options": [
+      "Apenas franceses",
+      "Apenas britânicos",
+      "Toda a gente",
+      "Apenas belgas"
+    ],
+    "correctIndex": 2,
+    "feedback": "As equipas são cosmopolitas e estão presentes nos 5 países que a Eurostar serve."
+  },
+  {
+    "id": 104,
+    "category": "Meio Ambiente",
+    "difficulty": "discovery",
+    "question": "Qual é o objetivo da Eurostar para a energia renovável até 2030?",
+    "options": [
+      "50%",
+      "75%",
+      "100%",
+      "90%"
+    ],
+    "correctIndex": 2,
+    "feedback": "A Eurostar visa 100% de energia renovável para os seus comboios até 2030."
+  },
+  {
+    "id": 105,
+    "category": "Meio Ambiente",
+    "difficulty": "discovery",
+    "question": "A Eurostar emite menos CO2 do que o avião para o mesmo trajeto.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Igual",
+      "Mais"
+    ],
+    "correctIndex": 0,
+    "feedback": "O comboio emite cerca de 90% menos CO2 do que um voo equivalente."
+  },
+  {
+    "id": 106,
+    "category": "Capacidade",
+    "difficulty": "discovery",
+    "question": "Que iniciativa implementou a Eurostar para reduzir o plástico?",
+    "options": [
+      "Nenhuma",
+      "Supressão de palhinhas de plástico",
+      "Supressão de todos os plásticos",
+      "Imposto sobre o plástico"
+    ],
+    "correctIndex": 1,
+    "feedback": "A Eurostar eliminou as palhinhas e garrafas de plástico de uso único."
+  },
+  {
+    "id": 107,
+    "category": "Meio Ambiente",
+    "difficulty": "discovery",
+    "question": "Em que país os comboios Eurostar já funcionam com energia eólica?",
+    "options": [
+      "França",
+      "Bélgica",
+      "Países Baixos",
+      "Reino Unido"
+    ],
+    "correctIndex": 2,
+    "feedback": "Nos Países Baixos, os comboios funcionam a 100% com energia eólica."
+  },
+  {
+    "id": 108,
+    "category": "Meio Ambiente",
+    "difficulty": "discovery",
+    "question": "A Eurostar reduziu a sua pegada de carbono em mais de 40% desde 2007.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas 20%",
+      "Aumentou"
+    ],
+    "correctIndex": 0,
+    "feedback": "A pegada de CO2 foi reduzida em mais de 40% graças ao programa Tread Lightly."
+  },
+  {
+    "id": 109,
+    "category": "Engenharia",
+    "difficulty": "discovery",
+    "question": "Quantos gramas de CO2 por passageiro/km emite a Eurostar em média?",
+    "options": [
+      "15,8 g",
+      "5,8 g",
+      "25,8 g",
+      "1,8 g"
+    ],
+    "correctIndex": 1,
+    "feedback": "As viagens na Eurostar emitem em média 5,8 g de CO2/pax/km."
+  },
+  {
+    "id": 110,
+    "category": "Meio Ambiente",
+    "difficulty": "discovery",
+    "question": "Que tipo de energia utiliza a Eurostar principalmente?",
+    "options": [
+      "Diesel",
+      "Eletricidade",
+      "Gás",
+      "Carvão"
+    ],
+    "correctIndex": 1,
+    "feedback": "A Eurostar utiliza eletricidade para todos os seus comboios."
+  },
+  {
+    "id": 111,
+    "category": "Comida e Bebida",
+    "difficulty": "discovery",
+    "question": "A Eurostar utiliza ingredientes biológicos e locais para os seus menus.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas biológicos",
+      "Apenas locais"
+    ],
+    "correctIndex": 0,
+    "feedback": "Os menus privilegiam os ingredientes da época, biológicos e locais."
+  },
+  {
+    "id": 112,
+    "category": "Engenharia",
+    "difficulty": "discovery",
+    "question": "Que medida ajuda os maquinistas a poupar eletricidade?",
+    "options": [
+      "Condução manual",
+      "Software de eco-condução",
+      "Velocidade reduzida",
+      "Menos comboios"
+    ],
+    "correctIndex": 1,
+    "feedback": "Um software ajuda os maquinistas a otimizar o consumo elétrico."
+  },
+  {
+    "id": 113,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Em que abordagem se insere a supressão de plásticos de uso único?",
+    "options": [
+      "Poupança",
+      "Circularidade e redução de resíduos",
+      "Tendência",
+      "Obrigação legal"
+    ],
+    "correctIndex": 1,
+    "feedback": "Isto faz parte da estratégia de circularidade da Eurostar."
+  },
+  {
+    "id": 114,
+    "category": "Meio Ambiente",
+    "difficulty": "discovery",
+    "question": "Os uniformes da Eurostar são fabricados com materiais sustentáveis.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas alguns",
+      "Nunca"
+    ],
+    "correctIndex": 0,
+    "feedback": "A Eurostar privilegia os materiais sustentáveis para uniformes e equipamentos."
+  },
+  {
+    "id": 115,
+    "category": "Meio Ambiente",
+    "difficulty": "discovery",
+    "question": "Que parte da energia britânica da Eurostar provém de fontes renováveis?",
+    "options": [
+      "10%",
+      "25%",
+      "Cerca de 40%",
+      "60%"
+    ],
+    "correctIndex": 2,
+    "feedback": "No Reino Unido, cerca de 40% da energia é renovável."
+  },
+  {
+    "id": 116,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Com que parceiro colabora a Eurostar para plantar árvores?",
+    "options": [
+      "Greenpeace",
+      "WWF",
+      "Woodland Trust",
+      "UNESCO"
+    ],
+    "correctIndex": 2,
+    "feedback": "A Eurostar trabalha com a Woodland Trust e ReforestAction."
+  },
+  {
+    "id": 117,
+    "category": "Meio Ambiente",
+    "difficulty": "discovery",
+    "question": "A Eurostar tem um programa ambiental chamado 'Tread Lightly'.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Green Travel",
+      "Eco Journey"
+    ],
+    "correctIndex": 0,
+    "feedback": "Tread Lightly é o programa ambiental lançado em 2007."
+  },
+  {
+    "id": 118,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "A Eurostar reduz o desperdício alimentar permitindo o quê?",
+    "options": [
+      "Menu único",
+      "Pedir refeições adaptadas antes da viagem",
+      "Sem refeições",
+      "Refeições congeladas"
+    ],
+    "correctIndex": 1,
+    "feedback": "Pode pedir uma refeição adaptada às suas restrições alimentares."
+  },
+  {
+    "id": 119,
+    "category": "Engenharia",
+    "difficulty": "discovery",
+    "question": "Que recorde de velocidade estabeleceu a Eurostar no Reino Unido?",
+    "options": [
+      "300 km/h",
+      "320 km/h",
+      "334,7 km/h",
+      "350 km/h"
+    ],
+    "correctIndex": 2,
+    "feedback": "Um Eurostar atingiu 334,7 km/h durante um teste em 2003."
+  },
+  {
+    "id": 120,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "A Eurostar transportou a equipa do filme O Código Da Vinci para o Festival de Cannes.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas os atores",
+      "Jamais"
+    ],
+    "correctIndex": 0,
+    "feedback": "Um comboio especial ligou Londres a Cannes sem paragens em 2006."
+  },
+  {
+    "id": 121,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "Em que tempo recorde ligou a Eurostar Paris a Londres em 2007?",
+    "options": [
+      "2h00",
+      "2h03",
+      "1h58",
+      "2h11"
+    ],
+    "correctIndex": 1,
+    "feedback": "O recorde foi estabelecido em 2h03 e 39 segundos em setembro de 2007."
+  },
+  {
+    "id": 122,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "A família real britânica utiliza o Eurostar?",
+    "options": [
+      "Nunca",
+      "Sim, regularmente",
+      "Raramente",
+      "Apenas para cerimónias"
+    ],
+    "correctIndex": 1,
+    "feedback": "A família real viaja regularmente no Eurostar para Paris."
+  },
+  {
+    "id": 123,
+    "category": "Engenharia",
+    "difficulty": "discovery",
+    "question": "O Túnel da Mancha equivale a 169 Torres Eiffel postas umas a seguir às outras.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "150",
+      "200"
+    ],
+    "correctIndex": 0,
+    "feedback": "O comprimento de 50,5 km equivale a 169 Torres Eiffel."
+  },
+  {
+    "id": 124,
+    "category": "Engenharia",
+    "difficulty": "discovery",
+    "question": "Quantos comboios utilizam diariamente o Eurotúnel?",
+    "options": [
+      "20 comboios",
+      "40 comboios",
+      "Mais de 400 comboios",
+      "100 comboios"
+    ],
+    "correctIndex": 2,
+    "feedback": "Mais de 400 comboios por dia circulam no túnel (objetivo: 1200)."
+  },
+  {
+    "id": 125,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "A estação de St Pancras serviu de cenário para que filme famoso?",
+    "options": [
+      "James Bond",
+      "Harry Potter",
+      "Sherlock Holmes",
+      "Missão Impossível"
+    ],
+    "correctIndex": 1,
+    "feedback": "St Pancras aparece em várias cenas ferroviárias de Harry Potter."
+  },
+  {
+    "id": 126,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "Em 2012, a Eurostar transportou os atletas franceses para os JO de Londres.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas os medalhados",
+      "Jamais"
+    ],
+    "correctIndex": 0,
+    "feedback": "Os atletas franceses viajaram na Eurostar para os JO de Londres."
+  },
+  {
+    "id": 127,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "Qual era o tempo de viagem Paris-Londres no lançamento em 1994?",
+    "options": [
+      "2h15",
+      "2h30",
+      "Quase 3h",
+      "3h30"
+    ],
+    "correctIndex": 2,
+    "feedback": "Originalmente, a viagem durava quase 3 horas."
+  },
+  {
+    "id": 128,
+    "category": "Capacidade",
+    "difficulty": "discovery",
+    "question": "Quantos passageiros transportou a Eurostar desde a sua criação?",
+    "options": [
+      "100 milhões",
+      "Mais de 200 milhões",
+      "500 milhões",
+      "1 bilião"
+    ],
+    "correctIndex": 1,
+    "feedback": "Mais de 400 milhões de viajantes utilizaram a Eurostar desde 1994."
+  },
+  {
+    "id": 129,
+    "category": "Engenharia",
+    "difficulty": "discovery",
+    "question": "O Túnel da Mancha é o túnel submarino mais longo do mundo.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "O segundo",
+      "O terceiro"
+    ],
+    "correctIndex": 0,
+    "feedback": "Com 37,9 km debaixo do mar, é o túnel submarino mais longo."
+  },
+  {
+    "id": 130,
+    "category": "Engenharia",
+    "difficulty": "discovery",
+    "question": "A que profundidade se encontra o túnel abaixo do nível do mar?",
+    "options": [
+      "50 metros",
+      "75 metros",
+      "100 metros",
+      "150 metros"
+    ],
+    "correctIndex": 1,
+    "feedback": "O túnel está a 75 metros abaixo do nível do mar."
+  },
+  {
+    "id": 131,
+    "category": "Engenharia",
+    "difficulty": "discovery",
+    "question": "Quantos operários trabalharam na construção do túnel?",
+    "options": [
+      "5.000",
+      "Cerca de 13.000",
+      "20.000",
+      "30.000"
+    ],
+    "correctIndex": 1,
+    "feedback": "Cerca de 13.000 operários participaram nas obras durante 6 anos."
+  },
+  {
+    "id": 132,
+    "category": "Engenharia",
+    "difficulty": "discovery",
+    "question": "O túnel também transporta eletricidade entre França e o Reino Unido.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Previsto",
+      "Abandonado"
+    ],
+    "correctIndex": 0,
+    "feedback": "Desde 2021, dois cabos elétricos passam sob a Mancha."
+  },
+  {
+    "id": 133,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "Que percentagem do tráfego de passageiros Paris-Londres detém a Eurostar?",
+    "options": [
+      "50%",
+      "60%",
+      "70%",
+      "80%"
+    ],
+    "correctIndex": 2,
+    "feedback": "A Eurostar detém cerca de 70% do tráfego de passageiros nestes eixos."
+  },
+  {
+    "id": 134,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Em que língua principal são feitos os anúncios a bordo?",
+    "options": [
+      "Apenas inglês",
+      "Apenas francês",
+      "Inglês e francês",
+      "5 línguas"
+    ],
+    "correctIndex": 2,
+    "feedback": "Os anúncios são bilingues inglês-francês no mínimo."
+  },
+  {
+    "id": 135,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "A Eurostar dispõe de uma aplicação móvel.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Em desenvolvimento",
+      "Abandonada"
+    ],
+    "correctIndex": 0,
+    "feedback": "A aplicação Eurostar está disponível na App Store e Google Play."
+  },
+  {
+    "id": 136,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "Como são informados os passageiros sobre atrasos na estação?",
+    "options": [
+      "SMS",
+      "Anúncios sonoros",
+      "Apenas email",
+      "Sem informação"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os agentes asseguram os anúncios sonoros na estação."
+  },
+  {
+    "id": 137,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Existem ecrãs de informação a bordo dos novos comboios?",
+    "options": [
+      "Não",
+      "Sim, em cada carruagem",
+      "Apenas em Premier",
+      "Apenas no bar"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os comboios e320 têm ecrãs digitais em cada carruagem."
+  },
+  {
+    "id": 138,
+    "category": "Meio Ambiente",
+    "difficulty": "discovery",
+    "question": "Pode-se geolocalizar o comboio em tempo real através da plataforma de entretenimento.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas em França",
+      "Pago"
+    ],
+    "correctIndex": 0,
+    "feedback": "Está disponível um mapa de geolocalização em tempo real."
+  },
+  {
+    "id": 139,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "Como contactar o serviço ao cliente da Eurostar a partir das estações?",
+    "options": [
+      "Apenas por telefone",
+      "Balcões no local",
+      "Apenas email",
+      "Aplicação"
+    ],
+    "correctIndex": 0,
+    "feedback": "Recomenda-se vivamente contactar por telefone. As estações têm bilheteiras e pontos de informação."
+  },
+  {
+    "id": 140,
+    "category": "Capacidade",
+    "difficulty": "discovery",
+    "question": "Que rede social utiliza a Eurostar para comunicar com os viajantes?",
+    "options": [
+      "Nenhuma",
+      "Apenas Facebook",
+      "Várias redes sociais",
+      "Apenas LinkedIn"
+    ],
+    "correctIndex": 2,
+    "feedback": "A Eurostar está presente em várias plataformas sociais."
+  },
+  {
+    "id": 141,
+    "category": "Viagem",
+    "difficulty": "discovery",
+    "question": "Os bilhetes Eurostar são exclusivamente digitais.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Impressos ou digitais",
+      "Apenas impressos"
+    ],
+    "correctIndex": 2,
+    "feedback": "Os bilhetes podem ser impressos ou apresentados no smartphone."
+  },
+  {
+    "id": 142,
+    "category": "Viagem",
+    "difficulty": "discovery",
+    "question": "Onde se encontram as informações de viagem no seu bilhete?",
+    "options": [
+      "Apenas código QR",
+      "Apenas código de barras",
+      "Código QR e informações escritas",
+      "Sem informação"
+    ],
+    "correctIndex": 2,
+    "feedback": "O bilhete contém o código QR e toda a informação da viagem."
+  },
+  {
+    "id": 143,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "Como informa a Eurostar sobre mudanças de cais?",
+    "options": [
+      "Por SMS",
+      "Anúncios na estação e ecrãs",
+      "Apenas aplicação",
+      "Email"
+    ],
+    "correctIndex": 1,
+    "feedback": "Anúncios e painéis informam em tempo real."
+  },
+  {
+    "id": 144,
+    "category": "Viagem",
+    "difficulty": "discovery",
+    "question": "Pode reservar o bilhete Eurostar por telefone.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas internet",
+      "Apenas estação"
+    ],
+    "correctIndex": 0,
+    "feedback": "A reserva é possível online, por telefone ou na estação."
+  },
+  {
+    "id": 145,
+    "category": "Estações",
+    "difficulty": "discovery",
+    "question": "Para que número pode ligar para as estações de esqui?",
+    "options": [
+      "+33 892 35 35 35",
+      "44,123,456,789",
+      "+32 2 555 2555",
+      "Nenhum número"
+    ],
+    "correctIndex": 0,
+    "feedback": "O +33 892 35 35 35 está disponível 7 dias por semana das 8h às 20h."
+  },
+  {
+    "id": 146,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Como saber se o seu comboio está a horas?",
+    "options": [
+      "Ligar",
+      "Consultar site ou app",
+      "Adivinhar",
+      "Esperar na estação"
+    ],
+    "correctIndex": 1,
+    "feedback": "O site e a aplicação mostram os horários em tempo real."
+  },
+  {
+    "id": 147,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "A Eurostar envia notificações em caso de perturbação.",
+    "options": [
+      "Verdadeiro",
+      "Falso",
+      "Apenas por email",
+      "Jamais"
+    ],
+    "correctIndex": 0,
+    "feedback": "Os viajantes recebem notificações via app ou email."
+  },
+  {
+    "id": 148,
+    "category": "Cultura",
+    "difficulty": "discovery",
+    "question": "Em quantas línguas está disponível o site da Eurostar?",
+    "options": [
+      "2 línguas",
+      "3 línguas",
+      "5 línguas",
+      "10 línguas"
+    ],
+    "correctIndex": 2,
+    "feedback": "O site está disponível em francês, inglês, neerlandês, alemão e espanhol."
+  },
+  {
+    "id": 149,
+    "category": "Engenharia",
+    "difficulty": "intermediate",
+    "question": "Quem propôs pela primeira vez a ideia de um túnel sob a Mancha?",
+    "options": [
+      "Napoleão Bonaparte",
+      "Albert Mathieu-Favier em 1802",
+      "Winston Churchill",
+      "Margaret Thatcher"
+    ],
+    "correctIndex": 1,
+    "feedback": "O engenheiro francês Albert Mathieu-Favier propôs este projeto em 1802."
+  },
+  {
+    "id": 150,
+    "category": "História",
+    "difficulty": "intermediate",
+    "question": "Em que ano pararam os britânicos a primeira tentativa de construção do túnel?",
+    "options": [
+      "1850",
+      "1881",
+      "1900",
+      "1920"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os trabalhos de 1881 foram interrompidos por receio de invasão britânica."
+  },
+  {
+    "id": 151,
+    "category": "Engenharia",
+    "difficulty": "intermediate",
+    "question": "Que acordo em 1986 relançou o projeto do túnel?",
+    "options": [
+      "Tratado de Maastricht",
+      "Acordo Mitterrand-Thatcher",
+      "Tratado de Roma",
+      "Acordo de Schengen"
+    ],
+    "correctIndex": 1,
+    "feedback": "François Mitterrand e Margaret Thatcher assinaram o acordo em 1986."
+  },
+  {
+    "id": 152,
+    "category": "História",
+    "difficulty": "intermediate",
+    "question": "Em que ano se encontraram os mineiros franceses e britânicos sob a Mancha?",
+    "options": [
+      "1988",
+      "1990",
+      "1993",
+      "1994"
+    ],
+    "correctIndex": 1,
+    "feedback": "Graham Fagg e Philippe Cozette apertaram as mãos a 1 de dezembro de 1990."
+  },
+  {
+    "id": 153,
+    "category": "Engenharia",
+    "difficulty": "intermediate",
+    "question": "Quanto custou a construção do Túnel da Mancha?",
+    "options": [
+      "5 mil milhões de euros",
+      "10 mil milhões de euros",
+      "15 mil milhões de euros",
+      "20 mil milhões de euros"
+    ],
+    "correctIndex": 2,
+    "feedback": "O túnel exigiu um investimento de 15 mil milhões de euros."
+  },
+  {
+    "id": 154,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Que empresa era responsável pela secção britânica da Eurostar antes da privatização?",
+    "options": [
+      "British Rail",
+      "European Passenger Services",
+      "Virgin Trains",
+      "Great Western"
+    ],
+    "correctIndex": 1,
+    "feedback": "A European Passenger Services (EPS) geria a secção britânica."
+  },
+  {
+    "id": 155,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "A Eurostar nasceu da cooperação de quantas empresas ferroviárias?",
+    "options": [
+      "2 empresas",
+      "3 empresas",
+      "4 empresas",
+      "5 empresas"
+    ],
+    "correctIndex": 1,
+    "feedback": "A SNCF, a SNCB e a British Rail criaram a Eurostar em 1990."
+  },
+  {
+    "id": 156,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Qual é o nome dos comboios TGV utilizados pela Eurostar?",
+    "options": [
+      "TGV Duplex",
+      "TGV Atlantique",
+      "TGV TMST",
+      "TGV POS"
+    ],
+    "correctIndex": 2,
+    "feedback": "TMST significa TransManche SuperTrain."
+  },
+  {
+    "id": 157,
+    "category": "História",
+    "difficulty": "intermediate",
+    "question": "Em que ano foi concluída a linha High Speed 1 britânica?",
+    "options": [
+      "2000",
+      "2003",
+      "2007",
+      "2010"
+    ],
+    "correctIndex": 2,
+    "feedback": "A High Speed 1 foi concluída em 2007, permitindo a mudança para St Pancras."
+  },
+  {
+    "id": 158,
+    "category": "Engenharia",
+    "difficulty": "intermediate",
+    "question": "Que linha TGV em França liga Paris ao Túnel da Mancha?",
+    "options": [
+      "LGV Atlantique",
+      "LGV Nord",
+      "LGV Est",
+      "LGV Sud-Est"
+    ],
+    "correctIndex": 1,
+    "feedback": "A LGV Nord liga Paris ao túnel via Lille."
+  },
+  {
+    "id": 159,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Quantos comboios e320 introduziu a Eurostar na sua frota?",
+    "options": [
+      "10 comboios",
+      "17 comboios",
+      "25 comboios",
+      "30 comboios"
+    ],
+    "correctIndex": 1,
+    "feedback": "17 novos comboios e320 foram introduzidos progressivamente."
+  },
+  {
+    "id": 160,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Que sociedade detém a Eurostar desde a sua reestruturação?",
+    "options": [
+      "Apenas a SNCF",
+      "Eurostar Group",
+      "Getlink",
+      "Thalys"
+    ],
+    "correctIndex": 1,
+    "feedback": "O Eurostar Group detém tanto a Eurostar como as antigas atividades da Thalys."
+  },
+  {
+    "id": 161,
+    "category": "História",
+    "difficulty": "intermediate",
+    "question": "Em que ano a Thalys se fundiu com a Eurostar?",
+    "options": [
+      "2020",
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "correctIndex": 3,
+    "feedback": "Em outubro de 2023, a Thalys tornou-se Eurostar."
+  },
+  {
+    "id": 162,
+    "category": "Capacidade",
+    "difficulty": "intermediate",
+    "question": "Quantos passageiros pode transportar um comboio e320?",
+    "options": [
+      "756",
+      "894",
+      "908",
+      "989"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os e320 podem transportar 894 passageiros, 20% mais do que os modelos antigos."
+  },
+  {
+    "id": 163,
+    "category": "Engenharia",
+    "difficulty": "intermediate",
+    "question": "Que velocidade máxima podem atingir os comboios e320?",
+    "options": [
+      "300 km/h",
+      "320 km/h",
+      "334 km/h",
+      "350 km/h"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os e320 podem atingir 320 km/h."
+  },
+  {
+    "id": 164,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Quantas estações serve a Eurostar em França?",
+    "options": [
+      "3 estações",
+      "5 estações",
+      "7 estações",
+      "Mais de 7"
+    ],
+    "correctIndex": 3,
+    "feedback": "A Eurostar serve Paris, Lille, Calais, Marne-la-Vallée e várias estações alpinas."
+  },
+  {
+    "id": 165,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Que estação Eurostar Snow permite aceder a Val d'Isère?",
+    "options": [
+      "Moûtiers",
+      "Bourg-Saint-Maurice",
+      "Albertville",
+      "Chambéry"
+    ],
+    "correctIndex": 1,
+    "feedback": "Bourg-Saint-Maurice serve Val d'Isère e Les Arcs."
+  },
+  {
+    "id": 166,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "A partir de que estação belga se pode apanhar o Eurostar Snow?",
+    "options": [
+      "Liège",
+      "Antuérpia",
+      "Bruges",
+      "Namur"
+    ],
+    "correctIndex": 1,
+    "feedback": "Antuérpia e Bruxelas são os pontos de partida do Eurostar Snow."
+  },
+  {
+    "id": 167,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Quanto tempo dura a viagem Amesterdão-Londres?",
+    "options": [
+      "2h30",
+      "3h41",
+      "4h00",
+      "4h30"
+    ],
+    "correctIndex": 1,
+    "feedback": "A viagem Amesterdão-Londres dura cerca de 3h41."
+  },
+  {
+    "id": 168,
+    "category": "Rede",
+    "difficulty": "intermediate",
+    "question": "Que cidade prevê a Eurostar servir até 2030?",
+    "options": [
+      "Berlim",
+      "Genebra",
+      "Viena",
+      "Copenhaga"
+    ],
+    "correctIndex": 1,
+    "feedback": "Genebra e Frankfurt estão previstas para 2030."
+  },
+  {
+    "id": 169,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Quantas estâncias de esqui serve o Eurostar Snow nos Três Vales?",
+    "options": [
+      "5 estâncias",
+      "8 estâncias",
+      "Mais de 12",
+      "3 estâncias"
+    ],
+    "correctIndex": 2,
+    "feedback": "Os Três Vales compreendem mais de 12 estâncias acessíveis."
+  },
+  {
+    "id": 170,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Que estação francesa utilizava a Eurostar para aceder a Avinhão no verão?",
+    "options": [
+      "Lyon",
+      "Marselha",
+      "Valence",
+      "Estação de Avinhão TGV"
+    ],
+    "correctIndex": 3,
+    "feedback": "A Eurostar servia Avinhão TGV durante a época estival."
+  },
+  {
+    "id": 171,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Quantos cais tem a estação de St Pancras?",
+    "options": [
+      "10 cais",
+      "13 cais",
+      "15 cais",
+      "20 cais"
+    ],
+    "correctIndex": 2,
+    "feedback": "St Pancras International conta com 15 cais."
+  },
+  {
+    "id": 172,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Qual é a estância de esqui mais alta da Europa acessível por Eurostar?",
+    "options": [
+      "Courchevel",
+      "Val Thorens",
+      "Tignes",
+      "Les Arcs"
+    ],
+    "correctIndex": 1,
+    "feedback": "Val Thorens a 2.300m é a estância mais alta da Europa."
+  },
+  {
+    "id": 173,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Que monumento famoso se pode ver perto de St Pancras?",
+    "options": [
+      "Big Ben",
+      "British Library",
+      "Tower Bridge",
+      "Buckingham Palace"
+    ],
+    "correctIndex": 1,
+    "feedback": "A British Library está situada mesmo ao lado de St Pancras."
+  },
+  {
+    "id": 174,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Quantas vezes foi Val Thorens eleita a melhor estância do mundo?",
+    "options": [
+      "3 vezes",
+      "5 vezes",
+      "7 vezes",
+      "10 vezes"
+    ],
+    "correctIndex": 2,
+    "feedback": "Val Thorens foi eleita 7 vezes a melhor estância de desportos de inverno."
+  },
+  {
+    "id": 175,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Que linha Eurostar permite chegar a Colónia?",
+    "options": [
+      "Via Paris",
+      "Via Bruxelas",
+      "Via Amesterdão",
+      "Direto de Londres"
+    ],
+    "correctIndex": 2,
+    "feedback": "A Eurostar liga Amesterdão a Colónia e Bruxelas a Colónia."
+  },
+  {
+    "id": 176,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Em quanto tempo se pode chegar a Bruxelas a partir de Londres?",
+    "options": [
+      "1h51",
+      "1h59",
+      "2h28",
+      "1h28"
+    ],
+    "correctIndex": 0,
+    "feedback": "Bruxelas fica a 1h51 de Londres na Eurostar."
+  },
+  {
+    "id": 177,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Que estação serve diretamente a Disneyland Paris?",
+    "options": [
+      "Gare de Lyon",
+      "Marne-la-Vallée Chessy",
+      "Gare du Nord",
+      "Gare de l'Est"
+    ],
+    "correctIndex": 1,
+    "feedback": "Marne-la-Vallée Chessy é a estação da Disneyland Paris."
+  },
+  {
+    "id": 178,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Quanto tempo demora de Bruxelas à Disneyland Paris?",
+    "options": [
+      "45 minutos",
+      "1h29",
+      "2h00",
+      "2h30"
+    ],
+    "correctIndex": 1,
+    "feedback": "O trajeto direto demora 1h29 a partir de Bruxelas."
+  },
+  {
+    "id": 179,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Porque é que os controlos de passaporte ocorrem antes da partida?",
+    "options": [
+      "Para ganhar tempo",
+      "Sistema de controlos justapostos",
+      "Obrigação UE",
+      "Escolha aleatória"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os controlos justapostos permitem a chegada sem controlo adicional."
+  },
+  {
+    "id": 180,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Quantos controlos de passaporte se efetuam para ir para Londres a partir de Paris?",
+    "options": [
+      "Apenas um",
+      "Dois",
+      "Três",
+      "Nenhum"
+    ],
+    "correctIndex": 1,
+    "feedback": "Passa-se pelos controlos franceses e depois pelos britânicos."
+  },
+  {
+    "id": 181,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "O que significa o sistema EES previsto para as fronteiras da UE?",
+    "options": [
+      "European Exit System",
+      "Entry/Exit System",
+      "European Entry Security",
+      "Exit European System"
+    ],
+    "correctIndex": 1,
+    "feedback": "O novo sistema automatizado de entrada e saída da UE."
+  },
+  {
+    "id": 182,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Quanto investiram a Eurostar e a HS1 para o EES em St Pancras?",
+    "options": [
+      "1 milhão €",
+      "5 milhões €",
+      "10 milhões €",
+      "20 milhões €"
+    ],
+    "correctIndex": 2,
+    "feedback": "10 milhões de euros foram investidos para adaptar St Pancras."
+  },
+  {
+    "id": 183,
+    "category": "Capacidade",
+    "difficulty": "intermediate",
+    "question": "Os passageiros com passaporte biométrico podem usar as portas automáticas?",
+    "options": [
+      "Não",
+      "Sim",
+      "Apenas em Londres",
+      "Apenas em Paris"
+    ],
+    "correctIndex": 1,
+    "feedback": "Estão disponíveis portas automatizadas para passaportes biométricos."
+  },
+  {
+    "id": 184,
+    "category": "Viagem",
+    "difficulty": "intermediate",
+    "question": "Qual é a dimensão máxima para a bagagem standard?",
+    "options": [
+      "75 cm",
+      "85 cm",
+      "95 cm",
+      "100 cm"
+    ],
+    "correctIndex": 1,
+    "feedback": "A bagagem não deve exceder 85 cm de comprimento."
+  },
+  {
+    "id": 185,
+    "category": "Viagem",
+    "difficulty": "intermediate",
+    "question": "Os esquis contam para o número de bagagens permitidas?",
+    "options": [
+      "Sim",
+      "Não",
+      "Depende",
+      "Proibidos"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os esquis e pranchas de snowboard não contam para a quota de bagagem."
+  },
+  {
+    "id": 186,
+    "category": "Viagem",
+    "difficulty": "intermediate",
+    "question": "Qual é a dimensão máxima para sacos de golfe?",
+    "options": [
+      "85x35x35 cm",
+      "120x35x35 cm",
+      "100x40x40 cm",
+      "150x30x30 cm"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os sacos de golfe podem medir até 120x35x35 cm."
+  },
+  {
+    "id": 187,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Quantas garrafas de cerveja se podem levar para consumo a bordo?",
+    "options": [
+      "2 garrafas",
+      "4 garrafas",
+      "6 garrafas",
+      "Ilimitado"
+    ],
+    "correctIndex": 1,
+    "feedback": "4 garrafas de cerveja ou 1 garrafa de vinho por pessoa para consumo a bordo."
+  },
+  {
+    "id": 188,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Quais produtos perecíveis são permitidos a bordo?",
+    "options": [
+      "Carne",
+      "Peixe",
+      "Queijo fresco",
+      "Nenhum"
+    ],
+    "correctIndex": 3,
+    "feedback": "Carne, peixe e laticínios frescos são proibidos."
+  },
+  {
+    "id": 189,
+    "category": "Viagem",
+    "difficulty": "intermediate",
+    "question": "Quanto tempo antes da hora de partida fecha o check-in Premier?",
+    "options": [
+      "10 minutos",
+      "15 minutos",
+      "20 minutos",
+      "30 minutos"
+    ],
+    "correctIndex": 1,
+    "feedback": "O check-in Premier fecha 15 minutos antes da partida."
+  },
+  {
+    "id": 190,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Por que razão o Reino Unido exige formalidades específicas?",
+    "options": [
+      "Brexit",
+      "Fora do espaço Schengen",
+      "Leis britânicas",
+      "Tradição"
+    ],
+    "correctIndex": 1,
+    "feedback": "O Reino Unido nunca fez parte do espaço Schengen."
+  },
+  {
+    "id": 191,
+    "category": "Viagem",
+    "difficulty": "intermediate",
+    "question": "Que objetos devem ser retirados das malas no scanner?",
+    "options": [
+      "Apenas computadores portáteis",
+      "Todos os aparelhos eletrónicos",
+      "Apenas telemóveis",
+      "Nada"
+    ],
+    "correctIndex": 1,
+    "feedback": "Computadores, tablets, câmaras e pequenos aparelhos eletrónicos."
+  },
+  {
+    "id": 192,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Uma criança que viaja sozinha precisa de autorização parental?",
+    "options": [
+      "Não",
+      "Sim, autorização de saída",
+      "Apenas para o UK",
+      "Proibido"
+    ],
+    "correctIndex": 1,
+    "feedback": "É necessária uma autorização de saída do território para menores não acompanhados."
+  },
+  {
+    "id": 193,
+    "category": "História",
+    "difficulty": "intermediate",
+    "question": "A partir de que data o ETA é obrigatório para entrar no Reino Unido?",
+    "options": [
+      "Apr-25",
+      "Jun-25",
+      "Jan-26",
+      "Sep-25"
+    ],
+    "correctIndex": 0,
+    "feedback": "A partir de abril de 2025, o ETA é obrigatório."
+  },
+  {
+    "id": 194,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "São permitidas garrafas de gasolina de isqueiro?",
+    "options": [
+      "Sim",
+      "Não",
+      "Com autorização",
+      "Apenas vazias"
+    ],
+    "correctIndex": 1,
+    "feedback": "Todas as substâncias inflamáveis são proibidas, incluindo isqueiros a gás."
+  },
+  {
+    "id": 195,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "É permitido verniz das unhas a bordo?",
+    "options": [
+      "Sim",
+      "Não",
+      "Com limite",
+      "Proibido na cabine"
+    ],
+    "correctIndex": 0,
+    "feedback": "O verniz das unhas e a laca são aceites apesar de serem inflamáveis."
+  },
+  {
+    "id": 196,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "A Eurostar pode recusar artigos mesmo que não listados como proibidos?",
+    "options": [
+      "Não",
+      "Sim, segundo avaliação de segurança",
+      "Nunca",
+      "Com compensação"
+    ],
+    "correctIndex": 1,
+    "feedback": "A Eurostar reserva-se o direito de recusar qualquer artigo que apresente risco."
+  },
+  {
+    "id": 197,
+    "category": "Viagem",
+    "difficulty": "intermediate",
+    "question": "Existe um serviço de registo de bagagem na Eurostar?",
+    "options": [
+      "Não",
+      "Sim",
+      "Apenas em Londres",
+      "Abandonado"
+    ],
+    "correctIndex": 1,
+    "feedback": "Um serviço permite viajar com menos carga e transportar certos artigos específicos."
+  },
+  {
+    "id": 198,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Que documentação necessita um adulto francês para ir a Londres?",
+    "options": [
+      "CC suficiente",
+      "Passaporte obrigatório",
+      "Carta de condução",
+      "Nenhum documento"
+    ],
+    "correctIndex": 1,
+    "feedback": "Um passaporte válido é obrigatório para todos, incluindo crianças."
+  },
+  {
+    "id": 199,
+    "category": "Capacidade",
+    "difficulty": "intermediate",
+    "question": "Qual é a disposição dos assentos na classe Standard?",
+    "options": [
+      "2+1",
+      "2+2",
+      "3+2",
+      "1+1"
+    ],
+    "correctIndex": 1,
+    "feedback": "A classe Standard tem uma configuração 2+2."
+  },
+  {
+    "id": 200,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Quantos pontos é necessário acumular para passar ao nível Avantage do Club?",
+    "options": [
+      "300 pontos",
+      "500 pontos",
+      "600 pontos",
+      "1000 pontos"
+    ],
+    "correctIndex": 1,
+    "feedback": "São necessários 500 pontos."
+  },
+  {
+    "id": 201,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Quantos pontos para atingir o nível Carte Blanche?",
+    "options": [
+      "1500 pontos",
+      "1800 pontos",
+      "2900 pontos",
+      "3200 pontos"
+    ],
+    "correctIndex": 2,
+    "feedback": "2900 pontos dão acesso ao nível Carte Blanche."
+  },
+  {
+    "id": 202,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Quantos pontos extra ganha um membro Carte Blanche?",
+    "options": [
+      "25%",
+      "50%",
+      "75%",
+      "100%"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os membros Carte Blanche ganham 50% de pontos de bónus."
+  },
+  {
+    "id": 203,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Que bónus de pontos ganham os membros Étoile?",
+    "options": [
+      "50%",
+      "60%",
+      "75%",
+      "100%"
+    ],
+    "correctIndex": 2,
+    "feedback": "O nível Étoile concede 75% de pontos adicionais."
+  },
+  {
+    "id": 204,
+    "category": "Meio Ambiente",
+    "difficulty": "intermediate",
+    "question": "Pode converter os pontos Club Eurostar em pontos de hotel?",
+    "options": [
+      "Não",
+      "Sim, com ALL-Accor",
+      "Sim, com Hilton",
+      "Apenas comboio"
+    ],
+    "correctIndex": 1,
+    "feedback": "Existe uma parceria com o programa ALL da Accor."
+  },
+  {
+    "id": 205,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Quantos pontos Club Eurostar por 1000 pontos Reward Accor?",
+    "options": [
+      "200 pontos",
+      "300 pontos",
+      "500 pontos",
+      "1000 pontos"
+    ],
+    "correctIndex": 1,
+    "feedback": "2000 pontos Reward = 300 pontos Club Eurostar."
+  },
+  {
+    "id": 206,
+    "category": "Viagem",
+    "difficulty": "intermediate",
+    "question": "Os bilhetes Plus são reembolsáveis?",
+    "options": [
+      "Sim, sem custos",
+      "Sim, com taxa de 25€/£",
+      "Não reembolsáveis",
+      "Apenas em crédito"
+    ],
+    "correctIndex": 1,
+    "feedback": "Reembolsável até 7 dias antes com uma taxa de 25€/£ por trajeto."
+  },
+  {
+    "id": 207,
+    "category": "História",
+    "difficulty": "intermediate",
+    "question": "Até quando se pode trocar um bilhete Premier?",
+    "options": [
+      "1h antes",
+      "12h antes",
+      "48h após a partida",
+      "7 dias antes"
+    ],
+    "correctIndex": 2,
+    "feedback": "Os bilhetes Premier são trocáveis ou reembolsáveis até 48h depois."
+  },
+  {
+    "id": 208,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Existem tomadas USB na classe Standard?",
+    "options": [
+      "Sim",
+      "Não",
+      "Apenas comboios novos",
+      "Opcional"
+    ],
+    "correctIndex": 1,
+    "feedback": "As tomadas USB estão disponíveis apenas em Plus e Premier."
+  },
+  {
+    "id": 209,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "O que inclui a refeição na classe Plus nas linhas de Londres?",
+    "options": [
+      "Refeição quente",
+      "Refeição ligeira e bebidas",
+      "Apenas bebidas",
+      "Menu gourmet"
+    ],
+    "correctIndex": 1,
+    "feedback": "É servida uma refeição ligeira com bebidas na classe Plus."
+  },
+  {
+    "id": 210,
+    "category": "Comida e Bebida",
+    "difficulty": "intermediate",
+    "question": "De quantos pratos é composto o menu Eurostar Premier?",
+    "options": [
+      "2 pratos",
+      "3 pratos",
+      "4 pratos",
+      "5 pratos"
+    ],
+    "correctIndex": 2,
+    "feedback": "O menu Premier é uma refeição gourmet de 4 pratos com champanhe."
+  },
+  {
+    "id": 211,
+    "category": "Comida e Bebida",
+    "difficulty": "intermediate",
+    "question": "Os lounges Premier oferecem um bar de cocktails?",
+    "options": [
+      "Não",
+      "Sim, em Londres e Paris",
+      "Sim, em todo o lado",
+      "Apenas Londres"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os lounges de Londres e Paris têm o seu próprio bar de cocktails."
+  },
+  {
+    "id": 212,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Que garantia oferece a classe Premier em caso de problema?",
+    "options": [
+      "Reembolso",
+      "Embarque garantido no próprio dia",
+      "Hotel grátis",
+      "Upgrade automático"
+    ],
+    "correctIndex": 1,
+    "feedback": "A Premier oferece uma garantia de embarque no mesmo dia."
+  },
+  {
+    "id": 213,
+    "category": "História",
+    "difficulty": "intermediate",
+    "question": "As refeições Premier são criadas por chefs de renome?",
+    "options": [
+      "Não",
+      "Sim",
+      "Apenas a bordo",
+      "Refeições padrão"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os menus são criados por alguns dos melhores chefs da Europa."
+  },
+  {
+    "id": 214,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Existe luz de leitura individual na classe Plus?",
+    "options": [
+      "Não",
+      "Sim",
+      "Apenas Premier",
+      "A pedido"
+    ],
+    "correctIndex": 1,
+    "feedback": "Cada lugar Plus e Premier dispõe de uma luz de leitura."
+  },
+  {
+    "id": 215,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "O Club Eurostar oferece uma Loja para gastar os pontos?",
+    "options": [
+      "Não",
+      "Sim, para níveis Avantage e Carte Blanche",
+      "Para todos",
+      "Descontinuado"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os membros Avantage e superiores podem comprar na Loja Club Eurostar."
+  },
+  {
+    "id": 216,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Pode reservar um táxi a bordo na classe Premier?",
+    "options": [
+      "Não",
+      "Sim",
+      "Apenas em Londres",
+      "Pago"
+    ],
+    "correctIndex": 1,
+    "feedback": "É oferecido um serviço de reserva de táxi na classe Premier."
+  },
+  {
+    "id": 217,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Os jornais são oferecidos na classe Standard?",
+    "options": [
+      "Sim",
+      "Não",
+      "Pagos",
+      "A pedido"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os jornais são oferecidos apenas na classe Premier."
+  },
+  {
+    "id": 218,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Quanto custa a adesão ao Club Eurostar?",
+    "options": [
+      "29€/ano",
+      "49€/ano",
+      "Gratuita",
+      "99€/ano"
+    ],
+    "correctIndex": 2,
+    "feedback": "A adesão ao Club Eurostar é totalmente gratuita para todos."
+  },
+  {
+    "id": 219,
+    "category": "História",
+    "difficulty": "intermediate",
+    "question": "Em que ano foi construída originalmente a estação de St Pancras?",
+    "options": [
+      "1850",
+      "1868",
+      "1900",
+      "1920"
+    ],
+    "correctIndex": 1,
+    "feedback": "St Pancras foi inaugurada a 1 de outubro de 1868."
+  },
+  {
+    "id": 220,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Quem desenhou o telhado abobadado de St Pancras?",
+    "options": [
+      "George Gilbert Scott",
+      "William Henry Barlow",
+      "Gustave Eiffel",
+      "Lewis Cubitt"
+    ],
+    "correctIndex": 1,
+    "feedback": "William Henry Barlow desenhou o hangar de comboios com o seu telhado icónico."
+  },
+  {
+    "id": 221,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Qual era a maior superfície fechada do mundo em 1868?",
+    "options": [
+      "Estação St Pancras",
+      "Crystal Palace",
+      "Grand Central Nova Iorque",
+      "Gare d'Orsay"
+    ],
+    "correctIndex": 0,
+    "feedback": "O hangar de St Pancras era o maior espaço fechado de vão único do mundo."
+  },
+  {
+    "id": 222,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Qual era a utilização original do nível inferior de St Pancras?",
+    "options": [
+      "Parque de estacionamento",
+      "Armazém de cerveja",
+      "Escritório",
+      "Habitação"
+    ],
+    "correctIndex": 1,
+    "feedback": "Um vasto armazém de cerveja de Burton-on-Trent ocupava o nível inferior."
+  },
+  {
+    "id": 223,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Quem é John Betjeman cuja estátua se encontra em St Pancras?",
+    "options": [
+      "Arquiteto",
+      "Poeta que salvou a estação",
+      "Primeiro-Ministro",
+      "Engenheiro"
+    ],
+    "correctIndex": 1,
+    "feedback": "Este poeta britânico desempenhou um papel fundamental na salvação da estação."
+  },
+  {
+    "id": 224,
+    "category": "História",
+    "difficulty": "intermediate",
+    "question": "Que escultor criou The Meeting Place?",
+    "options": [
+      "Henry Moore",
+      "Paul Day",
+      "Antony Gormley",
+      "Barbara Hepworth"
+    ],
+    "correctIndex": 1,
+    "feedback": "O artista britânico Paul Day criou esta escultura de 20 toneladas."
+  },
+  {
+    "id": 225,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Quantas linhas de metro servem exatamente King's Cross St Pancras?",
+    "options": [
+      "4 linhas",
+      "5 linhas",
+      "6 linhas",
+      "8 linhas"
+    ],
+    "correctIndex": 2,
+    "feedback": "6 linhas de metro fazem desta estação a mais conectada."
+  },
+  {
+    "id": 226,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Que loja de luxo se encontra em St Pancras?",
+    "options": [
+      "Harrods",
+      "Fortnum & Mason",
+      "Selfridges",
+      "Liberty"
+    ],
+    "correctIndex": 1,
+    "feedback": "Fortnum & Mason, a mercearia fina real, está presente em St Pancras."
+  },
+  {
+    "id": 227,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Que estilo arquitetónico caracteriza King's Cross ao lado de St Pancras?",
+    "options": [
+      "Gótico",
+      "Minimalista funcional",
+      "Arte Nova",
+      "Barroco"
+    ],
+    "correctIndex": 1,
+    "feedback": "Lewis Cubitt desenhou King's Cross num estilo simples e funcional."
+  },
+  {
+    "id": 228,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Por que existem relógios gigantes nas estações vitorianas?",
+    "options": [
+      "Decoração",
+      "Para uniformizar a hora dos comboios",
+      "Tradição",
+      "Obrigação legal"
+    ],
+    "correctIndex": 1,
+    "feedback": "A hora foi uniformizada no Reino Unido em 1880 para gerir os horários dos comboios."
+  },
+  {
+    "id": 229,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Que canal passa ao longo da estação de King's Cross?",
+    "options": [
+      "Grand Union Canal",
+      "Regent's Canal",
+      "Thames Canal",
+      "Oxford Canal"
+    ],
+    "correctIndex": 1,
+    "feedback": "O Regent's Canal passa perto de King's Cross."
+  },
+  {
+    "id": 230,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "O que era Coal Drops Yard na era vitoriana?",
+    "options": [
+      "Mercado",
+      "Centro de armazenamento de carvão",
+      "Fábrica",
+      "Estação"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os comboios descarregavam o carvão diretamente para carroças puxadas por cavalos."
+  },
+  {
+    "id": 231,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Que bairro renovado se encontra perto de King's Cross?",
+    "options": [
+      "Granary Square",
+      "Trafalgar Square",
+      "Leicester Square",
+      "Piccadilly"
+    ],
+    "correctIndex": 0,
+    "feedback": "Granary Square, antigo centro de armazenamento de cereais, foi reabilitado."
+  },
+  {
+    "id": 232,
+    "category": "Engenharia",
+    "difficulty": "intermediate",
+    "question": "Quanto mede o hangar de St Pancras em comprimento?",
+    "options": [
+      "500 pés",
+      "689 pés",
+      "800 pés",
+      "1000 pés"
+    ],
+    "correctIndex": 1,
+    "feedback": "O hangar mede 689 pés (210m) de comprimento e 240 pés (73m) de largura."
+  },
+  {
+    "id": 233,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Como está classificada St Pancras no património britânico?",
+    "options": [
+      "Grade II",
+      "Grade I",
+      "Grade III",
+      "Não classificada"
+    ],
+    "correctIndex": 1,
+    "feedback": "St Pancras é um edifício classificado Grade I pela sua arquitetura excecional."
+  },
+  {
+    "id": 234,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Qual é a duração da formação para ser maquinista de linha Eurostar?",
+    "options": [
+      "6 meses",
+      "12 meses",
+      "18 meses",
+      "24 meses"
+    ],
+    "correctIndex": 1,
+    "feedback": "A formação dura 12 meses para um maquinista de linha."
+  },
+  {
+    "id": 235,
+    "category": "Rede",
+    "difficulty": "intermediate",
+    "question": "Quantos países deve dominar um maquinista Eurostar?",
+    "options": [
+      "1 país",
+      "2 países",
+      "3 países no mínimo",
+      "5 países"
+    ],
+    "correctIndex": 2,
+    "feedback": "Os maquinistas conduzem na Bélgica, França e Inglaterra no mínimo."
+  },
+  {
+    "id": 236,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Que idade mínima é necessária para ser maquinista na SNCF?",
+    "options": [
+      "16 anos",
+      "18 anos",
+      "21 anos",
+      "25 anos"
+    ],
+    "correctIndex": 1,
+    "feedback": "É necessário ter pelo menos 18 anos para integrar a formação."
+  },
+  {
+    "id": 237,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Que nível de estudos mínimo é exigido para maquinista?",
+    "options": [
+      "Sem diploma",
+      "CAP/BEP (Ensino Profissional)",
+      "12º ano",
+      "Licenciatura"
+    ],
+    "correctIndex": 1,
+    "feedback": "Um CAP ou BEP (Ensino Profissional), preferencialmente técnico, é o mínimo exigido."
+  },
+  {
+    "id": 238,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Os maquinistas efetuam reparações menores?",
+    "options": [
+      "Não, nunca",
+      "Sim, de primeiro nível",
+      "Apenas na estação",
+      "Com assistência"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os maquinistas podem efetuar reparações de primeiro nível."
+  },
+  {
+    "id": 239,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Que exame médico fazem os maquinistas?",
+    "options": [
+      "Nenhum",
+      "Uma vez na contratação",
+      "Anual",
+      "A cada 5 anos"
+    ],
+    "correctIndex": 2,
+    "feedback": "Um exame médico anual é obrigatório para os maquinistas."
+  },
+  {
+    "id": 240,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "O que faz um agente de estação antes da partida do comboio?",
+    "options": [
+      "Vende bilhetes",
+      "Verifica pontos de segurança",
+      "Conduz o comboio",
+      "Serve refeições"
+    ],
+    "correctIndex": 1,
+    "feedback": "Verifica a segurança (portas, limpeza) antes da partida."
+  },
+  {
+    "id": 241,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Os agentes de estação trabalham por turnos?",
+    "options": [
+      "Não, 9-17h",
+      "Sim, 3 turnos dia/noite",
+      "Apenas de dia",
+      "Apenas de noite"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os horários seguem um padrão de 3 turnos, dia ou noite, consoante o tráfego de comboios."
+  },
+  {
+    "id": 242,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Quem faz os anúncios sonoros na estação?",
+    "options": [
+      "Sistema automático",
+      "Agentes de estação",
+      "Revisores",
+      "Maquinistas"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os agentes de estação asseguram os anúncios de serviços e correspondências."
+  },
+  {
+    "id": 243,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Os agentes da Eurostar participam na luta antifraude?",
+    "options": [
+      "Não",
+      "Sim",
+      "Apenas os revisores",
+      "Com a polícia"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os agentes contribuem para as operações de combate à fraude."
+  },
+  {
+    "id": 244,
+    "category": "Rede",
+    "difficulty": "intermediate",
+    "question": "Em quantos países estão presentes os mais de 2000 colaboradores da Eurostar?",
+    "options": [
+      "2 países",
+      "3 países",
+      "5 países",
+      "7 países"
+    ],
+    "correctIndex": 2,
+    "feedback": "As equipas estão repartidas por 5 países europeus."
+  },
+  {
+    "id": 245,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Quem dá o sinal de partida do comboio na estação?",
+    "options": [
+      "Maquinista sozinho",
+      "Agente de estação com maquinista",
+      "Automático",
+      "Chefe de estação"
+    ],
+    "correctIndex": 1,
+    "feedback": "O agente de estação coordena com o maquinista para a partida."
+  },
+  {
+    "id": 246,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Que competência chave é exigida para um agente de bordo?",
+    "options": [
+      "Diploma de hotelaria",
+      "Sentido de serviço",
+      "Mestrado",
+      "Licença especial"
+    ],
+    "correctIndex": 1,
+    "feedback": "O sentido de serviço e a facilidade de relacionamento são essenciais."
+  },
+  {
+    "id": 247,
+    "category": "Estações",
+    "difficulty": "intermediate",
+    "question": "Os agentes de estação montam fisicamente os comboios?",
+    "options": [
+      "Não",
+      "Sim, engate/desengate",
+      "Apenas em França",
+      "É automático"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os agentes efetuam o engate das carruagens durante as manobras."
+  },
+  {
+    "id": 248,
+    "category": "Capacidade",
+    "difficulty": "intermediate",
+    "question": "Quem gere a informação aos viajantes em caso de perturbação?",
+    "options": [
+      "Ninguém",
+      "Agentes de estação e de bordo",
+      "Apenas o maquinista",
+      "Centro de chamadas"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os agentes informam e assistem tanto em situações normais como perturbadas."
+  },
+  {
+    "id": 249,
+    "category": "Meio Ambiente",
+    "difficulty": "intermediate",
+    "question": "Quanto reduziu a Eurostar as suas emissões de carbono desde 2011?",
+    "options": [
+      "10%",
+      "20%",
+      "32%",
+      "50%"
+    ],
+    "correctIndex": 2,
+    "feedback": "Foi realizada uma redução de 32% entre 2011 e 2019."
+  },
+  {
+    "id": 250,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Quanto reduziu a Eurostar os seus resíduos em 8 anos?",
+    "options": [
+      "25%",
+      "30%",
+      "40%",
+      "50%"
+    ],
+    "correctIndex": 3,
+    "feedback": "Os resíduos foram reduzidos em 50% em 8 anos."
+  },
+  {
+    "id": 251,
+    "category": "Meio Ambiente",
+    "difficulty": "intermediate",
+    "question": "Que programa ambiental lançou a Eurostar em 10 pontos?",
+    "options": [
+      "Green Travel",
+      "Tread Lightly",
+      "Eco Journey",
+      "Clean Train"
+    ],
+    "correctIndex": 1,
+    "feedback": "O programa Tread Lightly em 10 pontos orienta a estratégia ambiental."
+  },
+  {
+    "id": 252,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Quantas árvores a Eurostar se comprometeu a plantar por ano?",
+    "options": [
+      "10.000",
+      "20.000",
+      "30.000",
+      "50.000"
+    ],
+    "correctIndex": 1,
+    "feedback": "A Eurostar planta cerca de 20.000 árvores por ano desde 2020."
+  },
+  {
+    "id": 253,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Com que organizações a Eurostar planta árvores?",
+    "options": [
+      "Apenas WWF",
+      "Woodland Trust e ReforestAction",
+      "Greenpeace",
+      "UNESCO"
+    ],
+    "correctIndex": 1,
+    "feedback": "Parcerias com Woodland Trust, ReforestAction e Trees for All."
+  },
+  {
+    "id": 254,
+    "category": "Rede",
+    "difficulty": "intermediate",
+    "question": "Em quantos países a Eurostar planta árvores?",
+    "options": [
+      "2 países",
+      "4 países",
+      "6 países",
+      "10 países"
+    ],
+    "correctIndex": 1,
+    "feedback": "No Reino Unido, França, Bélgica e Países Baixos."
+  },
+  {
+    "id": 255,
+    "category": "Meio Ambiente",
+    "difficulty": "intermediate",
+    "question": "Que tipo de talheres utiliza a Eurostar para reduzir o plástico?",
+    "options": [
+      "Plástico reciclado",
+      "Talheres de madeira",
+      "Metal reutilizável",
+      "Bambu"
+    ],
+    "correctIndex": 1,
+    "feedback": "Talheres de madeira substituem os talheres de plástico."
+  },
+  {
+    "id": 256,
+    "category": "História",
+    "difficulty": "intermediate",
+    "question": "Em que ano a Eurostar eliminou as garrafas de plástico em Premier?",
+    "options": [
+      "2018",
+      "2019",
+      "2020",
+      "2021"
+    ],
+    "correctIndex": 1,
+    "feedback": "As garrafas de uso único foram eliminadas em 2019-2020."
+  },
+  {
+    "id": 257,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "Que embalagem privilegia a Eurostar para a comida?",
+    "options": [
+      "Plástico",
+      "Embalagens ecológicas recicláveis",
+      "Alumínio",
+      "Papel simples"
+    ],
+    "correctIndex": 1,
+    "feedback": "São utilizadas embalagens ecológicas e recicláveis."
+  },
+  {
+    "id": 258,
+    "category": "Meio Ambiente",
+    "difficulty": "intermediate",
+    "question": "Que parceiro aéreo tem a Eurostar para oferecer ligações de baixo carbono?",
+    "options": [
+      "British Airways",
+      "Air France",
+      "KLM",
+      "EasyJet"
+    ],
+    "correctIndex": 2,
+    "feedback": "A Eurostar associou-se à KLM para ligações após voos de longo curso."
+  },
+  {
+    "id": 259,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "O que é a circularidade na estratégia da Eurostar?",
+    "options": [
+      "Comboios circulares",
+      "Reciclagem e reutilização de recursos",
+      "Trajetos em círculo",
+      "Economia local"
+    ],
+    "correctIndex": 1,
+    "feedback": "A circularidade visa reciclar, upcyclar e utilizar materiais sustentáveis."
+  },
+  {
+    "id": 260,
+    "category": "Engenharia",
+    "difficulty": "intermediate",
+    "question": "Como reduz a Eurostar o consumo elétrico em andamento?",
+    "options": [
+      "Velocidade reduzida",
+      "Software de eco-condução",
+      "Menos comboios",
+      "Paragens frequentes"
+    ],
+    "correctIndex": 1,
+    "feedback": "Softwares ajudam os maquinistas a minimizar o consumo."
+  },
+  {
+    "id": 261,
+    "category": "Capacidade",
+    "difficulty": "intermediate",
+    "question": "Que objetivo de passageiros visa a Eurostar para 2030?",
+    "options": [
+      "20 milhões",
+      "25 milhões",
+      "30 milhões",
+      "40 milhões"
+    ],
+    "correctIndex": 2,
+    "feedback": "A Eurostar visa 30 milhões de passageiros até 2030."
+  },
+  {
+    "id": 262,
+    "category": "Meio Ambiente",
+    "difficulty": "intermediate",
+    "question": "Com que empresa explora a Eurostar a energia solar?",
+    "options": [
+      "EDF",
+      "Infrabel",
+      "Engie",
+      "Total"
+    ],
+    "correctIndex": 1,
+    "feedback": "A Infrabel explora a instalação de projetos solares com a Eurostar."
+  },
+  {
+    "id": 263,
+    "category": "Comida e Bebida",
+    "difficulty": "intermediate",
+    "question": "Os menus Eurostar utilizam ingredientes sazonais?",
+    "options": [
+      "Não",
+      "Sim, tanto quanto possível",
+      "Apenas no verão",
+      "Nunca"
+    ],
+    "correctIndex": 1,
+    "feedback": "Ingredientes da época, biológicos e locais são privilegiados."
+  },
+  {
+    "id": 264,
+    "category": "Meio Ambiente",
+    "difficulty": "intermediate",
+    "question": "A Eurostar realizou o seu Balanço de Carbono com que empresa?",
+    "options": [
+      "Carbone 4",
+      "EcoRes",
+      "ADEME",
+      "Deloitte"
+    ],
+    "correctIndex": 1,
+    "feedback": "A EcoRes criou o balanço de carbono unificado para o Eurostar Group."
+  },
+  {
+    "id": 265,
+    "category": "Meio Ambiente",
+    "difficulty": "intermediate",
+    "question": "Que âmbitos (scopes) cobre o Balanço de Carbono da Eurostar?",
+    "options": [
+      "Scope 1 apenas",
+      "Scopes 1 e 2",
+      "Scopes 1, 2 e 3",
+      "Scope 3 apenas"
+    ],
+    "correctIndex": 2,
+    "feedback": "O balanço completo inclui os scopes 1, 2 e 3."
+  },
+  {
+    "id": 266,
+    "category": "Cultura",
+    "difficulty": "intermediate",
+    "question": "A Eurostar definiu objetivos SBTi?",
+    "options": [
+      "Não",
+      "Sim",
+      "Em projeto",
+      "Abandonado"
+    ],
+    "correctIndex": 1,
+    "feedback": "A Eurostar trabalha em objetivos SBTi (Science Based Targets initiative)."
+  },
+  {
+    "id": 267,
+    "category": "Meio Ambiente",
+    "difficulty": "intermediate",
+    "question": "Em comparação com o avião, quantas vezes menos CO2 emite a Eurostar?",
+    "options": [
+      "2 vezes menos",
+      "5 vezes menos",
+      "Cerca de 10 vezes menos",
+      "20 vezes menos"
+    ],
+    "correctIndex": 2,
+    "feedback": "O comboio emite cerca de 90% menos CO2 do que um voo equivalente."
+  },
+  {
+    "id": 268,
+    "category": "Viagem",
+    "difficulty": "intermediate",
+    "question": "A Eurostar eliminou os bilhetes de papel?",
+    "options": [
+      "Não",
+      "Em redução de 50%",
+      "Totalmente eliminados",
+      "Nunca"
+    ],
+    "correctIndex": 1,
+    "feedback": "Objetivo de reduzir para metade a utilização de bilhetes de papel."
+  },
+  {
+    "id": 269,
+    "category": "Cultura",
+    "difficulty": "expert",
+    "question": "Quem era Albert Mathieu-Favier?",
+    "options": [
+      "Arquiteto",
+      "Engenheiro de minas francês",
+      "Primeiro-Ministro",
+      "Industrial"
+    ],
+    "correctIndex": 1,
+    "feedback": "Este engenheiro de minas propôs o primeiro projeto de túnel em 1802."
+  },
+  {
+    "id": 270,
+    "category": "Cultura",
+    "difficulty": "expert",
+    "question": "Qual era o conceito original de travessia proposto por Mathieu-Favier?",
+    "options": [
+      "Comboios a vapor",
+      "Carruagens com lâmpadas a óleo",
+      "Barcos subterrâneos",
+      "Automóveis"
+    ],
+    "correctIndex": 1,
+    "feedback": "Ele imaginava carruagens a atravessar um túnel iluminado por lâmpadas."
+  },
+  {
+    "id": 271,
+    "category": "História",
+    "difficulty": "expert",
+    "question": "Em que ano foram tentadas as primeiras escavações do túnel?",
+    "options": [
+      "1850",
+      "1875",
+      "1881",
+      "1890"
+    ],
+    "correctIndex": 2,
+    "feedback": "As primeiras tentativas de escavação ocorreram em 1881."
+  },
+  {
+    "id": 272,
+    "category": "Cultura",
+    "difficulty": "expert",
+    "question": "Por que razão os britânicos pararam os trabalhos de 1881?",
+    "options": [
+      "Custo demasiado elevado",
+      "Medo de invasão militar",
+      "Problemas técnicos",
+      "Guerra"
+    ],
+    "correctIndex": 1,
+    "feedback": "O medo de uma invasão francesa motivou a paragem dos trabalhos."
+  },
+  {
+    "id": 273,
+    "category": "Cultura",
+    "difficulty": "expert",
+    "question": "Que evento em 1962 influenciou a decisão de criar uma linha dedicada?",
+    "options": [
+      "Crise dos mísseis",
+      "Exposição Internacional",
+      "Guerra Fria",
+      "Greve da SNCF"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os problemas de tráfego durante a Exposição de 1862 motivaram a linha dedicada."
+  },
+  {
+    "id": 274,
+    "category": "História",
+    "difficulty": "expert",
+    "question": "Que empresa britânica criou a European Passenger Services?",
+    "options": [
+      "Virgin",
+      "British Rail",
+      "Great Western",
+      "Network Rail"
+    ],
+    "correctIndex": 1,
+    "feedback": "A British Rail criou a EPS para gerir a secção britânica."
+  },
+  {
+    "id": 275,
+    "category": "Cultura",
+    "difficulty": "expert",
+    "question": "Quantas composições TMST foram encomendadas em 1989?",
+    "options": [
+      "20 composições",
+      "25 composições",
+      "30 composições",
+      "40 composições"
+    ],
+    "correctIndex": 2,
+    "feedback": "30 composições foram encomendadas em dezembro de 1989."
+  },
+  {
+    "id": 276,
+    "category": "História",
+    "difficulty": "expert",
+    "question": "Quando é que o primeiro comboio de teste Eurostar atravessou o túnel?",
+    "options": [
+      "Maio-93",
+      "Junho-93",
+      "Nov-93",
+      "Jan-94"
+    ],
+    "correctIndex": 1,
+    "feedback": "A 20 de junho de 1993, teve lugar o primeiro teste."
+  },
+  {
+    "id": 277,
+    "category": "Engenharia",
+    "difficulty": "expert",
+    "question": "Quantas empresas britânicas construíram o túnel?",
+    "options": [
+      "3 empresas",
+      "5 empresas",
+      "7 empresas",
+      "10 empresas"
+    ],
+    "correctIndex": 1,
+    "feedback": "5 empresas britânicas e 5 francesas formaram o consórcio."
+  },
+  {
+    "id": 278,
+    "category": "Cultura",
+    "difficulty": "expert",
+    "question": "Qual é o nome do consórcio que construiu a High Speed 1?",
+    "options": [
+      "Channel Link",
+      "ACT (Alstom-Carillion-TSO)",
+      "Eurolink",
+      "British Tunnel"
+    ],
+    "correctIndex": 1,
+    "feedback": "ACT era uma joint venture da Alstom, Carillion e TSO."
+  },
+  {
+    "id": 279,
+    "category": "Engenharia",
+    "difficulty": "expert",
+    "question": "Quantos quilómetros de High Speed 1 foram entregues em julho de 2007?",
+    "options": [
+      "30 km",
+      "40 km",
+      "50 km",
+      "60 km"
+    ],
+    "correctIndex": 1,
+    "feedback": "40 km de linha, metade dos quais em túnel, foram entregues."
+  },
+  {
+    "id": 280,
+    "category": "Cultura",
+    "difficulty": "expert",
+    "question": "Qual foi o custo do contrato High Speed 1 fase 2?",
+    "options": [
+      "100 milhões €",
+      "150 milhões €",
+      "178 milhões €",
+      "200 milhões €"
+    ],
+    "correctIndex": 2,
+    "feedback": "O contrato ascendia a 178 milhões de euros."
+  },
+  {
+    "id": 281,
+    "category": "História",
+    "difficulty": "expert",
+    "question": "Que estação britânica intermédia foi criada na HS1?",
+    "options": [
+      "Stratford e Ebbsfleet",
+      "Canterbury",
+      "Dover",
+      "Apenas Ashford"
+    ],
+    "correctIndex": 0,
+    "feedback": "Duas novas estações foram equipadas: Ebbsfleet e Stratford."
+  },
+  {
+    "id": 282,
+    "category": "Engenharia",
+    "difficulty": "expert",
+    "question": "Que percentagem do túnel é utilizada pelos comboios (não shuttles)?",
+    "options": [
+      "30%",
+      "50%",
+      "75%",
+      "100%"
+    ],
+    "correctIndex": 1,
+    "feedback": "BR e SNCF contrataram o uso de metade da capacidade do túnel."
+  },
+  {
+    "id": 283,
+    "category": "Engenharia",
+    "difficulty": "expert",
+    "question": "Qual era a velocidade do Eurostar no túnel originalmente?",
+    "options": [
+      "130 km/h",
+      "160 km/h",
+      "200 km/h",
+      "300 km/h"
+    ],
+    "correctIndex": 1,
+    "feedback": "Os comboios circulavam a 160 km/h no túnel no início."
+  },
+  {
+    "id": 284,
+    "category": "História",
+    "difficulty": "expert",
+    "question": "Em que ano a Eurostar estabeleceu o seu primeiro recorde de velocidade?",
+    "options": [
+      "2000",
+      "2003",
+      "2005",
+      "2007"
+    ],
+    "correctIndex": 1,
+    "feedback": "Em 2003, a Eurostar atingiu 334 km/h, reduzindo o tempo para 2h30."
+  },
+  {
+    "id": 285,
+    "category": "Estações",
+    "difficulty": "expert",
+    "question": "Que composição estabeleceu o recorde de 2h03 Paris-Londres?",
+    "options": [
+      "3209/10",
+      "3213/14",
+      "3223/3224",
+      "3230/31"
+    ],
+    "correctIndex": 2,
+    "feedback": "A composição 3223/3224 realizou este desempenho em setembro de 2007."
+  },
+  {
+    "id": 286,
+    "category": "Engenharia",
+    "difficulty": "expert",
+    "question": "Que velocidade máxima foi atingida na LGV Nord durante o recorde?",
+    "options": [
+      "300 km/h",
+      "314 km/h",
+      "325 km/h",
+      "334 km/h"
+    ],
+    "correctIndex": 2,
+    "feedback": "325 km/h foram atingidos na LGV Nord."
+  },
+  {
+    "id": 287,
+    "category": "Engenharia",
+    "difficulty": "expert",
+    "question": "Que velocidade na High Speed 1 durante o recorde de 2007?",
+    "options": [
+      "300 km/h",
+      "310 km/h",
+      "314 km/h",
+      "320 km/h"
+    ],
+    "correctIndex": 2,
+    "feedback": "314 km/h foram atingidos na High Speed 1."
+  },
+  {
+    "id": 288,
+    "category": "Estações",
+    "difficulty": "expert",
+    "question": "Que recorde Bruxelas-Londres estabeleceu a composição 3223/3224?",
+    "options": [
+      "1h43",
+      "1h51",
+      "1h58",
+      "2h01"
+    ],
+    "correctIndex": 0,
+    "feedback": "O trajeto foi efetuado em 1h43 e 53 segundos."
+  },
+  {
+    "id": 289,
+    "category": "Capacidade",
+    "difficulty": "expert",
+    "question": "Quantos passageiros tinha a Eurostar transportado em 2010?",
+    "options": [
+      "50 milhões acumulados",
+      "100 milhões acumulados",
+      "150 milhões acumulados",
+      "200 milhões acumulados"
+    ],
+    "correctIndex": 1,
+    "feedback": "A Eurostar ultrapassou os 100 milhões de passageiros acumulados em 2010."
+  },
+  {
+    "id": 290,
+    "category": "Capacidade",
+    "difficulty": "expert",
+    "question": "Quantos passageiros tinham sido transportados no final de 2013 (acumulado)?",
+    "options": [
+      "120 milhões",
+      "140 milhões",
+      "160 milhões",
+      "180 milhões"
+    ],
+    "correctIndex": 1,
+    "feedback": "140 milhões de passageiros acumulados após 20 anos de exploração."
+  },
+  {
+    "id": 291,
+    "category": "Engenharia",
+    "difficulty": "expert",
+    "question": "Quantos comboios Eurostar passam diariamente pelo túnel (2010)?",
+    "options": [
+      "30 comboios",
+      "50 comboios",
+      "70 comboios",
+      "100 comboios"
+    ],
+    "correctIndex": 1,
+    "feedback": "Cerca de 50 comboios Eurostar circulam diariamente."
+  },
+  {
+    "id": 292,
+    "category": "História",
+    "difficulty": "expert",
+    "question": "Em que ano foi inaugurada a linha Amesterdão-Londres?",
+    "options": [
+      "2016",
+      "2018",
+      "2020",
+      "2022"
+    ],
+    "correctIndex": 1,
+    "feedback": "Em abril de 2018, o serviço Amesterdão-Londres foi lançado."
+  },
+  {
+    "id": 293,
+    "category": "História",
+    "difficulty": "expert",
+    "question": "Até que ano a Getlink tem a concessão do túnel?",
+    "options": [
+      "2050",
+      "2070",
+      "2086",
+      "2100"
+    ],
+    "correctIndex": 2,
+    "feedback": "A concessão é válida até 2086."
+  },
+  {
+    "id": 294,
+    "category": "Engenharia",
+    "difficulty": "expert",
+    "question": "Qual é a profundidade do túnel abaixo do leito da Mancha?",
+    "options": [
+      "35 metros",
+      "45 metros",
+      "50 metros",
+      "60 metros"
+    ],
+    "correctIndex": 1,
+    "feedback": "O túnel está a 45 metros abaixo do fundo do mar."
+  },
+  {
+    "id": 295,
+    "category": "Engenharia",
+    "difficulty": "expert",
+    "question": "Qual é o diâmetro dos túneis ferroviários?",
+    "options": [
+      "6,5 m",
+      "7,6 m",
+      "8,5 m",
+      "9 m"
+    ],
+    "correctIndex": 1,
+    "feedback": "Cada túnel ferroviário tem um diâmetro de 7,6 metros."
+  },
+  {
+    "id": 296,
+    "category": "Engenharia",
+    "difficulty": "expert",
+    "question": "Que distância separa os dois túneis ferroviários?",
+    "options": [
+      "18 metros",
+      "22 metros",
+      "30 metros",
+      "35 metros"
+    ],
+    "correctIndex": 2,
+    "feedback": "Os túneis estão separados por 30 metros."
+  },
+  {
+    "id": 297,
+    "category": "Engenharia",
+    "difficulty": "expert",
+    "question": "Com que frequência existem galerias que ligam os túneis ao túnel de serviço?",
+    "options": [
+      "A cada 250 m",
+      "A cada 375 m",
+      "A cada 500 m",
+      "A cada 1000 m"
+    ],
+    "correctIndex": 1,
+    "feedback": "Existem galerias de comunicação a cada 375 metros."
+  },
+  {
+    "id": 298,
+    "category": "Engenharia",
+    "difficulty": "expert",
+    "question": "Quantos cruzamentos permitem mudar de túnel?",
+    "options": [
+      "Um",
+      "Dois",
+      "Três",
+      "Quatro"
+    ],
+    "correctIndex": 1,
+    "feedback": "Dois cruzamentos proporcionam flexibilidade operacional."
+  },
+  {
+    "id": 299,
+    "category": "Engenharia",
+    "difficulty": "expert",
+    "question": "Que túnel utilizam os shuttles para ir para Inglaterra?",
+    "options": [
+      "Túnel norte",
+      "Túnel sul",
+      "Túnel de serviço",
+      "Ambos"
+    ],
+    "correctIndex": 1,
+    "feedback": "O túnel sul é utilizado no sentido França-Inglaterra."
+  },
+  {
+    "id": 300,
+    "category": "Estações",
+    "difficulty": "expert",
+    "question": "Qual era a maior largura do telhado de St Pancras em 1868?",
+    "options": [
+      "200 pés",
+      "240 pés",
+      "280 pés",
+      "300 pés"
+    ],
+    "correctIndex": 1,
+    "feedback": "O telhado media 240 pés (73,2m) de largura."
+  },
+    {
+      "id": 301,
+      "category": "Estações",
+      "difficulty": "expert",
+      "question": "Que altura atinge o telhado de St Pancras?",
+      "options": [
+        "80 pés",
+        "90 pés",
+        "100 pés",
+        "120 pés"
+      ],
+      "correctIndex": 2,
+      "feedback": "O telhado culmina a 100 pés (30,5m) de altura."
+    },
+    {
+      "id": 302,
+      "category": "História",
+      "difficulty": "expert",
+      "question": "Que ano marca a abertura inicial de St Pancras?",
+      "options": [
+        "1865",
+        "1868",
+        "1870",
+        "1875"
+      ],
+      "correctIndex": 1,
+      "feedback": "St Pancras abriu a 1 de outubro de 1868."
+    },
+    {
+      "id": 303,
+      "category": "Estações",
+      "difficulty": "expert",
+      "question": "Que material utilizou Barlow para os pilares de St Pancras?",
+      "options": [
+        "Aço",
+        "Ferro forjado",
+        "Betão",
+        "Ferro fundido"
+      ],
+      "correctIndex": 1,
+      "feedback": "Pilares de ferro forjado sustentam o telhado de vão único."
+    },
+    {
+      "id": 304,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Que percentagem do comprimento total representa a secção submarina?",
+      "options": [
+        "60%",
+        "70%",
+        "75%",
+        "80%"
+      ],
+      "correctIndex": 2,
+      "feedback": "A parte sob o fundo do mar representa cerca de 75% do comprimento."
+    },
+    {
+      "id": 305,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Qual é o nome do primeiro protótipo TGV para o túnel?",
+      "options": [
+        "TGV001",
+        "TGV100",
+        "TGV TMST",
+        "TGV Protótipo"
+      ],
+      "correctIndex": 0,
+      "feedback": "O TGV001 foi o primeiro protótipo testado."
+    },
+    {
+      "id": 306,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Quantas carruagens compõem um comboio e320?",
+      "options": [
+        "10 carruagens",
+        "16 carruagens",
+        "20 carruagens",
+        "8 carruagens"
+      ],
+      "correctIndex": 1,
+      "feedback": "Os e320 são compostos por 16 carruagens."
+    },
+    {
+      "id": 307,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Que tensão elétrica utilizam os comboios Eurostar?",
+      "options": [
+        "1500V DC",
+        "15000V AC",
+        "25000V AC",
+        "3000V DC"
+      ],
+      "correctIndex": 2,
+      "feedback": "Os comboios utilizam 25 kV corrente alternada."
+    },
+    {
+      "id": 308,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Que sistema de sinalização utiliza a Eurostar em França?",
+      "options": [
+        "TVM",
+        "ETCS",
+        "TPWS",
+        "AWS"
+      ],
+      "correctIndex": 0,
+      "feedback": "O TVM (Transmission Voie-Machine) é utilizado nas linhas de alta velocidade francesas."
+    },
+    {
+      "id": 309,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Que sistema de sinalização no Reino Unido?",
+      "options": [
+        "TVM",
+        "ETCS Level 2",
+        "TPWS/AWS",
+        "KVB"
+      ],
+      "correctIndex": 1,
+      "feedback": "ETCS Level 2 é utilizado na High Speed 1."
+    },
+    {
+      "id": 310,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Quantos sistemas de sinalização deve dominar um maquinista Eurostar?",
+      "options": [
+        "2 sistemas",
+        "3 sistemas",
+        "4 sistemas",
+        "5 sistemas"
+      ],
+      "correctIndex": 2,
+      "feedback": "Os maquinistas devem dominar os sistemas francês, belga, britânico e do túnel."
+    },
+    {
+      "id": 311,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Que empresa gere a linha High Speed 1?",
+      "options": [
+        "Network Rail",
+        "HS1 Ltd",
+        "Eurostar",
+        "Getlink"
+      ],
+      "correctIndex": 1,
+      "feedback": "A HS1 Ltd gere a infraestrutura da linha de alta velocidade britânica."
+    },
+    {
+      "id": 312,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Quantos comboios pode o Eurotúnel acolher teoricamente por dia?",
+      "options": [
+        "400",
+        "800",
+        "1200",
+        "1500"
+      ],
+      "correctIndex": 2,
+      "feedback": "O objetivo é atingir 1200 comboios por dia."
+    },
+    {
+      "id": 313,
+      "category": "História",
+      "difficulty": "expert",
+      "question": "Quando foram instalados os cabos elétricos no túnel?",
+      "options": [
+        "Desde a origem",
+        "Em 2000",
+        "Em 2021",
+        "Nunca"
+      ],
+      "correctIndex": 2,
+      "feedback": "A instalação elétrica começou em 2021."
+    },
+    {
+      "id": 314,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Que percentagem da faturação da Getlink representa o transporte de eletricidade?",
+      "options": [
+        "10%",
+        "20%",
+        "30%",
+        "40%"
+      ],
+      "correctIndex": 2,
+      "feedback": "O transporte de eletricidade representa já 30% da faturação."
+    },
+    {
+      "id": 315,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Que Sociedade Americana designou o túnel como maravilha do mundo?",
+      "options": [
+        "ASA",
+        "ASCE",
+        "IEEE",
+        "AIA"
+      ],
+      "correctIndex": 1,
+      "feedback": "A Sociedade Americana de Engenheiros Civis designou-o em 1994."
+    },
+    {
+      "id": 316,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Que organização designou o túnel como projeto maior do século em 2013?",
+      "options": [
+        "UNESCO",
+        "FIDIC",
+        "Banco Mundial",
+        "Comissão UE"
+      ],
+      "correctIndex": 1,
+      "feedback": "A Federação Internacional de Engenheiros Consultores (FIDIC) em 2013."
+    },
+    {
+      "id": 317,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Quantas vias férreas tem cada túnel ferroviário?",
+      "options": [
+        "Uma única via",
+        "Duas vias",
+        "Três vias",
+        "Variável"
+      ],
+      "correctIndex": 0,
+      "feedback": "Cada túnel tem apenas uma via com catenária."
+    },
+    {
+      "id": 318,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "O túnel de serviço é rodoviário ou ferroviário?",
+      "options": [
+        "Ferroviário",
+        "Rodoviário",
+        "Ambos",
+        "Nenhum"
+      ],
+      "correctIndex": 1,
+      "feedback": "O túnel de serviço é rodoviário para manutenção e evacuações."
+    },
+    {
+      "id": 319,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Qual era a companhia original a gerir a Eurostar do lado britânico?",
+      "options": [
+        "Eurostar UK",
+        "European Passenger Services",
+        "British Eurostar",
+        "Channel Rail"
+      ],
+      "correctIndex": 1,
+      "feedback": "A EPS (European Passenger Services) era a divisão da British Rail."
+    },
+    {
+      "id": 320,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Como eram geridos os comboios Eurostar originalmente?",
+      "options": [
+        "Pela SNCF apenas",
+        "Em cooperação SNCF/SNCB/EPS",
+        "Pela Getlink",
+        "Pela UE"
+      ],
+      "correctIndex": 1,
+      "feedback": "Uma cooperação tripartida geria a exploração em cada território."
+    },
+    {
+      "id": 321,
+      "category": "História",
+      "difficulty": "expert",
+      "question": "Quando foi criada a Eurostar International?",
+      "options": [
+        "1988",
+        "1990",
+        "1994",
+        "2000"
+      ],
+      "correctIndex": 1,
+      "feedback": "A Eurostar International foi criada em 1990."
+    },
+    {
+      "id": 322,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Qual é a velocidade máxima dos e320 em serviço comercial?",
+      "options": [
+        "300 km/h",
+        "320 km/h",
+        "334 km/h",
+        "350 km/h"
+      ],
+      "correctIndex": 0,
+      "feedback": "Em exploração comercial, a velocidade máxima é 300 km/h."
+    },
+    {
+      "id": 323,
+      "category": "Capacidade",
+      "difficulty": "expert",
+      "question": "Quantos passageiros podiam transportar os primeiros comboios Eurostar?",
+      "options": [
+        "650",
+        "750",
+        "794",
+        "894"
+      ],
+      "correctIndex": 2,
+      "feedback": "Os TMST originais podiam transportar até 794 passageiros."
+    },
+    {
+      "id": 324,
+      "category": "Capacidade",
+      "difficulty": "expert",
+      "question": "Que aumento de capacidade trazem os e320?",
+      "options": [
+        "10%",
+        "20%",
+        "30%",
+        "40%"
+      ],
+      "correctIndex": 1,
+      "feedback": "Os e320 aumentam a capacidade em 20% por comboio."
+    },
+    {
+      "id": 325,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Quantas viagens diárias de ida e volta havia no lançamento em 1994?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "10"
+      ],
+      "correctIndex": 0,
+      "feedback": "Apenas 2 viagens diárias de ida e volta no início."
+    },
+    {
+      "id": 326,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Quantas viagens diárias de ida e volta após 20 anos?",
+      "options": [
+        "10",
+        "14",
+        "18",
+        "24"
+      ],
+      "correctIndex": 2,
+      "feedback": "18 viagens diárias de ida e volta após 20 anos de exploração."
+    },
+    {
+      "id": 327,
+      "category": "Estações",
+      "difficulty": "expert",
+      "question": "Quantos viajantes em todos os modos entre Paris-Londres em 1994?",
+      "options": [
+        "2 milhões",
+        "4 milhões",
+        "X",
+        "O dobro de 2014"
+      ],
+      "correctIndex": 3,
+      "feedback": "O número duplicou em relação a 1994 graças à Eurostar."
+    },
+    {
+      "id": 328,
+      "category": "Estações",
+      "difficulty": "expert",
+      "question": "Qual era o tempo de viagem inicial Paris-Londres em 1994?",
+      "options": [
+        "2h15",
+        "2h30",
+        "Quase 3h",
+        "3h30"
+      ],
+      "correctIndex": 2,
+      "feedback": "O trajeto inicial durava quase 3 horas."
+    },
+    {
+      "id": 329,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Quantos minutos foram ganhos com a High Speed 1 completa?",
+      "options": [
+        "10 minutos",
+        "15 minutos",
+        "20 minutos",
+        "30 minutos"
+      ],
+      "correctIndex": 2,
+      "feedback": "20 minutos foram ganhos com a conclusão da HS1."
+    },
+    {
+      "id": 330,
+      "category": "Estações",
+      "difficulty": "expert",
+      "question": "Qual era a estação londrina da Eurostar de 1994 a 2007?",
+      "options": [
+        "King's Cross",
+        "Waterloo",
+        "Victoria",
+        "Paddington"
+      ],
+      "correctIndex": 1,
+      "feedback": "Waterloo foi o terminal até à mudança para St Pancras."
+    },
+    {
+      "id": 331,
+      "category": "Capacidade",
+      "difficulty": "expert",
+      "question": "Quantos passageiros tinha a Eurostar transportado em 1995?",
+      "options": [
+        "Cerca de 3 milhões",
+        "Cerca de 5 milhões",
+        "Cerca de 7 milhões",
+        "Cerca de 10 milhões"
+      ],
+      "correctIndex": 0,
+      "feedback": "Cerca de 3 milhões em 1995, três vezes menos do que em 2013."
+    },
+    {
+      "id": 332,
+      "category": "Estações",
+      "difficulty": "expert",
+      "question": "Que quota de mercado Paris-Londres detinha a Eurostar em 2010?",
+      "options": [
+        "50%",
+        "60%",
+        "70%",
+        "80%"
+      ],
+      "correctIndex": 2,
+      "feedback": "70% do tráfego de passageiros nos eixos Paris-Londres e Bruxelas-Londres."
+    },
+    {
+      "id": 333,
+      "category": "Capacidade",
+      "difficulty": "expert",
+      "question": "Quantos passageiros transportou a Eurostar em 2006?",
+      "options": [
+        "5,85 milhões",
+        "7,85 milhões",
+        "9,85 milhões",
+        "11,85 milhões"
+      ],
+      "correctIndex": 1,
+      "feedback": "Mais de 7,85 milhões de viajantes em 2006."
+    },
+    {
+      "id": 334,
+      "category": "Capacidade",
+      "difficulty": "expert",
+      "question": "Qual foi o número de passageiros em 2013 (anual)?",
+      "options": [
+        "8 milhões",
+        "10 milhões",
+        "12 milhões",
+        "15 milhões"
+      ],
+      "correctIndex": 1,
+      "feedback": "10 milhões de passageiros transportados em 2013."
+    },
+    {
+      "id": 335,
+      "category": "Capacidade",
+      "difficulty": "expert",
+      "question": "Qual era a previsão inicial de passageiros que não foi atingida?",
+      "options": [
+        "15 milhões",
+        "20 milhões",
+        "25 milhões",
+        "30 milhões"
+      ],
+      "correctIndex": 1,
+      "feedback": "As previsões iniciais eram de 20 milhões (2x o realizado)."
+    },
+    {
+      "id": 336,
+      "category": "Capacidade",
+      "difficulty": "expert",
+      "question": "Quantos passageiros a Eurostar tinha transportado acumulados até 2024?",
+      "options": [
+        "300 milhões",
+        "400 milhões",
+        "500 milhões",
+        "600 milhões"
+      ],
+      "correctIndex": 2,
+      "feedback": "Mais de 400 milhões de passageiros utilizaram o túnel via Eurostar."
+    },
+    {
+      "id": 337,
+      "category": "Estações",
+      "difficulty": "expert",
+      "question": "Que estação britânica era utilizada para as ligações Ashford?",
+      "options": [
+        "Ashford International",
+        "Ashford Central",
+        "Ashford South",
+        "Ashford Eurostar"
+      ],
+      "correctIndex": 0,
+      "feedback": "Ashford International foi servida até 2007."
+    },
+    {
+      "id": 338,
+      "category": "História",
+      "difficulty": "expert",
+      "question": "Quando foi inaugurada a ligação Bruxelas-Paris-Londres?",
+      "options": [
+        "1994",
+        "1997",
+        "2000",
+        "2003"
+      ],
+      "correctIndex": 1,
+      "feedback": "Um novo túnel foi inaugurado em 1997 para Bruxelas."
+    },
+    {
+      "id": 339,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Quantos quilómetros tem a linha LGV Nord em França?",
+      "options": [
+        "200 km",
+        "250 km",
+        "333 km",
+        "400 km"
+      ],
+      "correctIndex": 2,
+      "feedback": "A LGV Nord tem 333 km entre Paris e a fronteira belga."
+    },
+    {
+      "id": 340,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Que linha belga LGV liga Bruxelas ao túnel?",
+      "options": [
+        "LGV 1",
+        "LGV 2",
+        "LGV Nord",
+        "HSL Zuid"
+      ],
+      "correctIndex": 0,
+      "feedback": "A LGV 1 belga (também chamada HSL 1) liga Bruxelas à fronteira francesa."
+    },
+    {
+      "id": 341,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Quanto mede a linha High Speed 1 no total?",
+      "options": [
+        "89 km",
+        "109 km",
+        "129 km",
+        "149 km"
+      ],
+      "correctIndex": 1,
+      "feedback": "A High Speed 1 mede 109 km entre o túnel e Londres."
+    },
+    {
+      "id": 342,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Qual era o nome de código do projeto antes de Eurostar?",
+      "options": [
+        "Channel Link",
+        "TransManche",
+        "European Express",
+        "Sem nome de código"
+      ],
+      "correctIndex": 3,
+      "feedback": "O nome Eurostar foi utilizado desde o início do projeto."
+    },
+    {
+      "id": 343,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Que empresa fabricou as composições TMST?",
+      "options": [
+        "Siemens",
+        "Alstom",
+        "Bombardier",
+        "Hitachi"
+      ],
+      "correctIndex": 1,
+      "feedback": "A Alstom (anteriormente GEC-Alsthom) fabricou os TMST."
+    },
+    {
+      "id": 344,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Qual foi o recorde de distância sem paragens estabelecido em 2006?",
+      "options": [
+        "1000 km",
+        "1200 km",
+        "1421 km",
+        "1600 km"
+      ],
+      "correctIndex": 2,
+      "feedback": "Londres-Cannes: 1421 km em 7h25 para a equipa de O Código Da Vinci."
+    },
+    {
+      "id": 345,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Que comboio Eurostar transportou a equipa de O Código Da Vinci?",
+      "options": [
+        "3209/10",
+        "3223/24",
+        "3213/14",
+        "3230/31"
+      ],
+      "correctIndex": 0,
+      "feedback": "A composição 3209/10 especialmente fretada estabeleceu este recorde."
+    },
+    {
+      "id": 346,
+      "category": "Estações",
+      "difficulty": "expert",
+      "question": "Para que festival foi organizada esta ligação Londres-Cannes?",
+      "options": [
+        "Festival de Veneza",
+        "Festival de Cannes",
+        "Festival de Berlim",
+        "Óscares"
+      ],
+      "correctIndex": 1,
+      "feedback": "Foi para o 59º Festival de Cannes em 2006."
+    },
+    {
+      "id": 347,
+      "category": "Estações",
+      "difficulty": "expert",
+      "question": "Quanto tempo durou a viagem Londres-Cannes?",
+      "options": [
+        "6h25",
+        "7h25",
+        "8h25",
+        "9h25"
+      ],
+      "correctIndex": 1,
+      "feedback": "A viagem durou 7 horas e 25 minutos."
+    },
+    {
+      "id": 348,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Que velocidade média para o recorde Paris-Londres 2007?",
+      "options": [
+        "220 km/h",
+        "238,7 km/h",
+        "250 km/h",
+        "280 km/h"
+      ],
+      "correctIndex": 1,
+      "feedback": "Velocidade média de 238,7 km/h para o trajeto em 2h03."
+    },
+    {
+      "id": 349,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Onde foi registada exatamente a velocidade de 334,7 km/h?",
+      "options": [
+        "Perto de Rochester",
+        "Nashenden Valley",
+        "Ambos",
+        "Canterbury"
+      ],
+      "correctIndex": 2,
+      "feedback": "A velocidade de 334,7 km/h foi registada em Nashenden Valley perto de Rochester."
+    },
+    {
+      "id": 350,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Que recorde de velocidade média Bruxelas-Londres em 2003?",
+      "options": [
+        "195 km/h",
+        "215,4 km/h",
+        "230 km/h",
+        "245 km/h"
+      ],
+      "correctIndex": 1,
+      "feedback": "Velocidade média de 215,4 km/h para o trajeto em 1h43."
+    },
+    {
+      "id": 351,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Durante os JO de 2012, o que fizeram alguns atletas franceses?",
+      "options": [
+        "Autografaram os comboios",
+        "Conduziram os comboios",
+        "Inauguraram uma estação",
+        "Protestaram"
+      ],
+      "correctIndex": 0,
+      "feedback": "Alguns atletas autografaram os comboios Eurostar."
+    },
+    {
+      "id": 352,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Que avaria grave afetou a Eurostar em 2008?",
+      "options": [
+        "Descarrilamento",
+        "Falha elétrica grave no inverno",
+        "Incêndio",
+        "Inundação"
+      ],
+      "correctIndex": 1,
+      "feedback": "Uma longa avaria invernal marcou o ano de 2008."
+    },
+    {
+      "id": 353,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Que recorde de velocidade TGV foi estabelecido na LGV Est em 2007?",
+      "options": [
+        "515 km/h",
+        "540 km/h",
+        "574,8 km/h",
+        "600 km/h"
+      ],
+      "correctIndex": 2,
+      "feedback": "O TGV V150 atingiu 574,8 km/h, recorde mundial sobre carris."
+    },
+    {
+      "id": 354,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Os comboios Eurostar e320 bateram recordes de velocidade?",
+      "options": [
+        "Sim, 350 km/h",
+        "Não, apenas velocidade comercial",
+        "Sim, 400 km/h",
+        "Sim, 334,7 km/h"
+      ],
+      "correctIndex": 1,
+      "feedback": "Os e320 são utilizados em exploração comercial sem recordes."
+    },
+    {
+      "id": 355,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Quantos comboios utilizam aproximadamente o túnel diariamente (todos os tipos)?",
+      "options": [
+        "200",
+        "300",
+        "Mais de 400",
+        "600"
+      ],
+      "correctIndex": 2,
+      "feedback": "Mais de 400 comboios por dia de todos os tipos combinados."
+    },
+    {
+      "id": 356,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "O túnel é o ... túnel ferroviário mais longo do mundo.",
+      "options": [
+        "1.º",
+        "2.º",
+        "3.º",
+        "5.º"
+      ],
+      "correctIndex": 2,
+      "feedback": "O túnel é o 2.º ou 3.º (dependendo da métrica) após o Seikan (Japão) em comprimento total."
+    },
+    {
+      "id": 357,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Quanto mede a secção submarina do túnel de Seikan?",
+      "options": [
+        "20,3 km",
+        "23,3 km",
+        "28,3 km",
+        "38 km"
+      ],
+      "correctIndex": 1,
+      "feedback": "A secção submarina do Seikan mede 23,3 km contra 38 km do Canal."
+    },
+    {
+      "id": 358,
+      "category": "Capacidade",
+      "difficulty": "expert",
+      "question": "Quanto pesa a estátua The Meeting Place?",
+      "options": [
+        "10 toneladas",
+        "15 toneladas",
+        "20 toneladas",
+        "30 toneladas"
+      ],
+      "correctIndex": 2,
+      "feedback": "A estátua de bronze pesa 20 toneladas."
+    },
+    {
+      "id": 359,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Que personalidade política francesa viaja regularmente na Eurostar?",
+      "options": [
+        "Ministros e Presidentes",
+        "Apenas embaixadores",
+        "Nunca",
+        "Uma vez por ano"
+      ],
+      "correctIndex": 0,
+      "feedback": "As personalidades políticas francesas utilizam regularmente a Eurostar."
+    },
+    {
+      "id": 360,
+      "category": "Estações",
+      "difficulty": "expert",
+      "question": "St Pancras está classificada como Grade I desde quando?",
+      "options": [
+        "Desde a construção",
+        "Anos 1960",
+        "Após renovação de 2007",
+        "Anos 1990"
+      ],
+      "correctIndex": 3,
+      "feedback": "A classificação Grade I foi obtida nos anos 1990 graças a John Betjeman."
+    },
+    {
+      "id": 361,
+      "category": "Estações",
+      "difficulty": "expert",
+      "question": "Quanto custou a renovação de St Pancras?",
+      "options": [
+        "100 milhões £",
+        "500 milhões £",
+        "800 milhões £",
+        "Mais de 1 mil milhões £"
+      ],
+      "correctIndex": 3,
+      "feedback": "A restauração completa custou mais de mil milhões de libras."
+    },
+    {
+      "id": 362,
+      "category": "Estações",
+      "difficulty": "expert",
+      "question": "Quantos operários trabalharam na restauração de St Pancras?",
+      "options": [
+        "500",
+        "1000",
+        "Mais de 2000",
+        "5000"
+      ],
+      "correctIndex": 2,
+      "feedback": "Mais de 2000 operários participaram na renovação."
+    },
+    {
+      "id": 363,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Qual era a utilização do Midland Grand Hotel antes da renovação?",
+      "options": [
+        "Hotel",
+        "Escritórios",
+        "Abandonado",
+        "Habitação social"
+      ],
+      "correctIndex": 2,
+      "feedback": "O hotel estava largamente abandonado antes da renovação."
+    },
+    {
+      "id": 364,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Que hotel de luxo ocupa agora o Midland Grand?",
+      "options": [
+        "Hilton",
+        "St Pancras Renaissance Hotel",
+        "Marriott",
+        "Four Seasons"
+      ],
+      "correctIndex": 1,
+      "feedback": "O St Pancras Renaissance Hotel ocupa o edifício histórico."
+    },
+    {
+      "id": 365,
+      "category": "Estações",
+      "difficulty": "expert",
+      "question": "Quantas lojas existem em St Pancras International?",
+      "options": [
+        "20 lojas",
+        "40 lojas",
+        "Mais de 60 lojas",
+        "100 lojas"
+      ],
+      "correctIndex": 2,
+      "feedback": "Mais de 60 lojas e restaurantes estão presentes."
+    },
+    {
+      "id": 366,
+      "category": "Estações",
+      "difficulty": "expert",
+      "question": "Que recorde detém o bar de champanhe de St Pancras?",
+      "options": [
+        "Maior do mundo",
+        "Mais longo da Europa",
+        "Mais caro",
+        "Mais antigo"
+      ],
+      "correctIndex": 1,
+      "feedback": "É o bar de champanhe mais longo da Europa."
+    },
+    {
+      "id": 367,
+      "category": "Comida e Bebida",
+      "difficulty": "expert",
+      "question": "Quantas garrafas de champanhe pode o bar armazenar?",
+      "options": [
+        "500",
+        "1000",
+        "Mais de 2000",
+        "5000"
+      ],
+      "correctIndex": 2,
+      "feedback": "O bar pode armazenar mais de 2000 garrafas."
+    },
+    {
+      "id": 368,
+      "category": "Estações",
+      "difficulty": "expert",
+      "question": "Que estação Eurostar serve Val Thorens, a mais alta da Europa?",
+      "options": [
+        "Aime-la-Plagne",
+        "Moûtiers",
+        "Landry",
+        "Bourg-Saint-Maurice"
+      ],
+      "correctIndex": 1,
+      "feedback": "Moûtiers é o ponto de acesso principal para Val Thorens."
+    },
+    {
+      "id": 369,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Qual era a alcunha dada ao túnel durante a sua construção?",
+      "options": [
+        "The Link",
+        "Chunnel",
+        "Eurotube",
+        "Channel Bridge"
+      ],
+      "correctIndex": 1,
+      "feedback": "Chunnel, contração de Channel Tunnel, era a alcunha popular."
+    },
+    {
+      "id": 370,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "É possível ver peixes a partir do túnel sob a Mancha?",
+      "options": [
+        "Sim",
+        "Não, apenas betão",
+        "Por vezes",
+        "Com iluminação especial"
+      ],
+      "correctIndex": 1,
+      "feedback": "Apenas se vê as paredes de betão armado, é escuro."
+    },
+    {
+      "id": 371,
+      "category": "História",
+      "difficulty": "expert",
+      "question": "Curiosidade: Quantas chávenas de chá são servidas anualmente a bordo da Eurostar?",
+      "options": [
+        "100.000",
+        "500.000",
+        "Mais de 1 milhão",
+        "100 milhões"
+      ],
+      "correctIndex": 2,
+      "feedback": "Mais de um milhão de chávenas de chá são servidas anualmente."
+    },
+    {
+      "id": 372,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Que queijo NÃO se pode transportar num Eurostar?",
+      "options": [
+        "Comté",
+        "Brie",
+        "Roquefort",
+        "Queijo fresco/leite cru"
+      ],
+      "correctIndex": 3,
+      "feedback": "Os laticínios frescos e perecíveis são proibidos."
+    },
+    {
+      "id": 373,
+      "category": "Estações",
+      "difficulty": "expert",
+      "question": "Que famosa Plataforma 9¾ se encontra perto de St Pancras?",
+      "options": [
+        "Na própria St Pancras",
+        "Na vizinha King's Cross",
+        "Em Victoria",
+        "Não existe"
+      ],
+      "correctIndex": 1,
+      "feedback": "A famosa plataforma de Harry Potter fica em King's Cross."
+    },
+    {
+      "id": 374,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Pode-se atravessar a Mancha de carro via túnel.",
+      "options": [
+        "Verdadeiro, com Le Shuttle",
+        "Falso",
+        "Apenas camiões",
+        "Proibido"
+      ],
+      "correctIndex": 0,
+      "feedback": "O Shuttle Getlink transporta carros e camiões."
+    },
+    {
+      "id": 375,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Quanto tempo demora a atravessar com o Le Shuttle?",
+      "options": [
+        "20 minutos",
+        "35 minutos",
+        "50 minutos",
+        "1 hora"
+      ],
+      "correctIndex": 1,
+      "feedback": "A travessia do Shuttle demora 35 minutos."
+    },
+    {
+      "id": 376,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Que rumor louco correu antes da abertura do túnel?",
+      "options": [
+        "Invasão de alienígenas",
+        "Propagação da raiva",
+        "Terramotos",
+        "Tsunami"
+      ],
+      "correctIndex": 1,
+      "feedback": "Alguns temiam a propagação da raiva vinda do continente."
+    },
+    {
+      "id": 377,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Quantas nacionalidades diferentes trabalharam no túnel?",
+      "options": [
+        "5",
+        "10",
+        "Mais de 15",
+        "Mais de 20"
+      ],
+      "correctIndex": 2,
+      "feedback": "Mais de 15 nacionalidades participaram na construção."
+    },
+    {
+      "id": 378,
+      "category": "Viagem",
+      "difficulty": "expert",
+      "question": "Que animal deu nome a uma parte do projeto?",
+      "options": [
+        "Leão",
+        "Águia",
+        "Tubarão",
+        "Nenhum"
+      ],
+      "correctIndex": 3,
+      "feedback": "Nenhum animal deu nome ao projeto."
+    },
+    {
+      "id": 379,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Existe uma loja duty-free a bordo da Eurostar.",
+      "options": [
+        "Verdadeiro",
+        "Falso",
+        "Apenas em Premier",
+        "Planeado"
+      ],
+      "correctIndex": 1,
+      "feedback": "Não há duty-free a bordo, mas sim lojas na estação."
+    },
+    {
+      "id": 380,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Que língua DEVE conhecer um maquinista Eurostar além da sua língua materna?",
+      "options": [
+        "Inglês",
+        "Francês",
+        "Ambas",
+        "Neerlandês"
+      ],
+      "correctIndex": 2,
+      "feedback": "O domínio do inglês e do francês é indispensável."
+    },
+    {
+      "id": 381,
+      "category": "Rede",
+      "difficulty": "expert",
+      "question": "Quanto tempo de formação é necessário para Países Baixos/Alemanha?",
+      "options": [
+        "Formação adicional",
+        "6 meses",
+        "1 ano",
+        "2 anos"
+      ],
+      "correctIndex": 0,
+      "feedback": "É necessária formação adicional para estes países."
+    },
+    {
+      "id": 382,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Qual é a temperatura constante no túnel?",
+      "options": [
+        "15°C",
+        "20°C",
+        "25°C",
+        "Variável"
+      ],
+      "correctIndex": 2,
+      "feedback": "A temperatura é constante a cerca de 25°C."
+    },
+    {
+      "id": 383,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Foram celebrados casamentos a bordo da Eurostar.",
+      "options": [
+        "Verdadeiro",
+        "Falso",
+        "Apenas uma vez",
+        "Planeado"
+      ],
+      "correctIndex": 0,
+      "feedback": "Foram organizadas cerimónias de casamento a bordo."
+    },
+    {
+      "id": 384,
+      "category": "Comida e Bebida",
+      "difficulty": "expert",
+      "question": "Qual é a refeição mais pedida na classe Premier?",
+      "options": [
+        "Frango",
+        "Peixe",
+        "Carne de vaca",
+        "Vegetariano"
+      ],
+      "correctIndex": 1,
+      "feedback": "Os pratos de peixe são muito populares em Premier."
+    },
+    {
+      "id": 385,
+      "category": "Comida e Bebida",
+      "difficulty": "expert",
+      "question": "Quantas garrafas de champanhe são servidas anualmente?",
+      "options": [
+        "10.000",
+        "50.000",
+        "Mais de 100.000",
+        "1 milhão"
+      ],
+      "correctIndex": 2,
+      "feedback": "Mais de 100.000 garrafas são servidas todos os anos."
+    },
+    {
+      "id": 386,
+      "category": "Comida e Bebida",
+      "difficulty": "expert",
+      "question": "Que marca de champanhe é principalmente servida em Premier?",
+      "options": [
+        "Moët & Chandon",
+        "Laurent-Perrier",
+        "Veuve Clicquot",
+        "Varia conforme a época"
+      ],
+      "correctIndex": 3,
+      "feedback": "Diferentes marcas são propostas consoante as épocas e menus."
+    },
+    {
+      "id": 387,
+      "category": "História",
+      "difficulty": "expert",
+      "question": "Um chef com estrela Michelin criou menus Eurostar.",
+      "options": [
+        "Verdadeiro",
+        "Falso",
+        "Vários chefs com estrela",
+        "Jamais"
+      ],
+      "correctIndex": 2,
+      "feedback": "Vários chefs de renome, incluindo com estrela Michelin, criaram menus."
+    },
+    {
+      "id": 388,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Que incidente famoso bloqueou a Eurostar durante horas em 2009?",
+      "options": [
+        "Greve",
+        "Falha elétrica no túnel",
+        "Neve",
+        "Acidente"
+      ],
+      "correctIndex": 1,
+      "feedback": "Avarias no túnel bloquearam os comboios durante horas."
+    },
+    {
+      "id": 389,
+      "category": "Capacidade",
+      "difficulty": "expert",
+      "question": "Quantos passageiros ficaram bloqueados durante a avaria de 2009?",
+      "options": [
+        "500",
+        "1000",
+        "Mais de 2000",
+        "5000"
+      ],
+      "correctIndex": 2,
+      "feedback": "Mais de 2000 passageiros ficaram retidos em 5 comboios."
+    },
+    {
+      "id": 390,
+      "category": "Engenharia",
+      "difficulty": "expert",
+      "question": "Que inovação tecnológica introduziu a Eurostar em 2016?",
+      "options": [
+        "WiFi gratuito",
+        "Assentos com massagem",
+        "Realidade virtual",
+        "Drones de serviço"
+      ],
+      "correctIndex": 0,
+      "feedback": "O WiFi gratuito foi implementado nos e320 em 2016."
+    },
+    {
+      "id": 391,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Pode-se carregar o telemóvel sem fios em alguns comboios.",
+      "options": [
+        "Verdadeiro",
+        "Falso",
+        "Apenas iPhone",
+        "Em projeto"
+      ],
+      "correctIndex": 0,
+      "feedback": "O carregamento sem fios está disponível em alguns assentos."
+    },
+    {
+      "id": 392,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Quantos filmes e séries estão disponíveis na plataforma?",
+      "options": [
+        "100 horas",
+        "200 horas",
+        "Mais de 300 horas",
+        "500 horas"
+      ],
+      "correctIndex": 2,
+      "feedback": "São propostas mais de 300 horas de conteúdo."
+    },
+    {
+      "id": 393,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Existem jogos para crianças na plataforma?",
+      "options": [
+        "Não",
+        "Sim, espaço dedicado",
+        "Pago",
+        "Aplicação separada"
+      ],
+      "correctIndex": 1,
+      "feedback": "Está disponível um espaço dedicado às crianças com jogos."
+    },
+    {
+      "id": 394,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Pode-se ver a posição GPS em tempo real a bordo?",
+      "options": [
+        "Não",
+        "Sim, via plataforma",
+        "Apenas em Premier",
+        "A pedido"
+      ],
+      "correctIndex": 1,
+      "feedback": "Um mapa de geolocalização em tempo real é acessível."
+    },
+    {
+      "id": 395,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "A Eurostar transportou obras de arte entre museus.",
+      "options": [
+        "Verdadeiro",
+        "Falso",
+        "Nunca oficialmente",
+        "Projeto futuro"
+      ],
+      "correctIndex": 0,
+      "feedback": "A Eurostar transportou obras de arte de forma segura."
+    },
+    {
+      "id": 396,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Que desporto teve um comboio especial Eurostar?",
+      "options": [
+        "Futebol",
+        "Rugby - Taça do Mundo",
+        "Ténis",
+        "Ciclismo"
+      ],
+      "correctIndex": 1,
+      "feedback": "Foram fretados comboios especiais para a Taça do Mundo de Rugby."
+    },
+    {
+      "id": 397,
+      "category": "Estações",
+      "difficulty": "expert",
+      "question": "Quantas estações de esqui serve o Eurostar Snow no total?",
+      "options": [
+        "3 estações",
+        "6 estações",
+        "10 estações",
+        "15 estações"
+      ],
+      "correctIndex": 1,
+      "feedback": "São servidas 6 estações alpinas: Chambéry, Albertville, Moûtiers, Aime-la-Plagne, Landry, Bourg-Saint-Maurice."
+    },
+    {
+      "id": 398,
+      "category": "Cultura",
+      "difficulty": "expert",
+      "question": "Em que dia da semana circula principalmente o Eurostar Snow?",
+      "options": [
+        "Sexta-feira",
+        "Sábado",
+        "Domingo",
+        "Todos os dias"
+      ],
+      "correctIndex": 1,
+      "feedback": "Os comboios circulam principalmente ao sábado de manhã."
+    },
+    {
+      "id": 399,
+      "category": "Viagem",
+      "difficulty": "expert",
+      "question": "Pode-se transportar esquis sem capa.",
+      "options": [
+        "Verdadeiro",
+        "Falso",
+        "Apenas dobráveis",
+        "Com suplemento"
+      ],
+      "correctIndex": 1,
+      "feedback": "Os esquis devem estar numa capa apropriada."
+    },
+    {
+      "id": 400,
+      "category": "Estações",
+      "difficulty": "expert",
+      "question": "Que estação acessível pela Eurostar acolheu os JO?",
+      "options": [
+        "Val d'Isère - JO 1992",
+        "Courchevel",
+        "Les Menuires",
+        "Tignes"
+      ],
+      "correctIndex": 0,
+      "feedback": "Val d'Isère e Albertville acolheram os JO de inverno de 1992."
+    }
+  ]
