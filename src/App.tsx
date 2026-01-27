@@ -279,9 +279,18 @@ const App = () => {
           </div>
 
           <div className="p-8 bg-white">
-            <span className="inline-block px-3 py-1 bg-blue-50 text-eurostar-blue text-[10px] font-bold uppercase rounded-full mb-4 tracking-wider border border-blue-100">
-              {q.category}
-            </span>
+            {/* LIGNE EN-TÊTE : Catégorie à gauche, ID unique à droite */}
+            <div className="flex justify-between items-start mb-6">
+                <span className="inline-block px-3 py-1 bg-blue-50 text-eurostar-blue text-[10px] font-bold uppercase rounded-full tracking-wider border border-blue-100">
+                  {q.category}
+                </span>
+                
+                {/* C'est ici que l'agent regarde : Le Numéro Unique */}
+                <span className="text-[10px] font-mono text-slate-400 border border-slate-200 px-2 py-1 rounded bg-slate-50">
+                  Ref: #{q.id}
+                </span>
+            </div>
+
             <h2 className="text-xl font-bold text-slate-800 mb-6 leading-snug">{q.question}</h2>
             
             {/* L'INDICE (Apparaît après le délai) */}
